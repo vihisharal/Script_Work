@@ -1,0 +1,36 @@
+name: Auto Split Markdown Files
+
+on:
+  push:
+    branches:
+      - main  # जर तुमची मुख्य ब्रांच 'master' असेल तर येथे 'master' करा
+    paths:
+      - 'input.md'
+      - 'split_markdown.py'
+  workflow_dispatch: # GitHub वरून मॅन्युअली रन करण्यासाठी
+
+permissions:
+  contents: write # रिपॉझिटरीमध्ये A.md आणि B.md सेव्ह करण्यासाठी परवानगी
+
+jobs:
+  split-markdown:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run split_markdown.py script
+        run: python split_markdown.py
+
+      - name: Commit and push A.md and B.md
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add A.md B.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update A.md and B.md" && git push)
