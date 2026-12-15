@@ -1,0 +1,39 @@
+name: Auto Merge, Split and Stats
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'before_marge/*.md'
+      - 'process_arkaprakasha.py'
+      - 'generate_stats.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-files:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Merge and Split Script
+        run: python process_arkaprakasha.py
+
+      - name: Generate Shloka Stats Report
+        run: python generate_stats.py
+
+      - name: Commit and Push Output Files
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add after_marge/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update A.md, B.md, and stats.md" && git push)
