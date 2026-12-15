@@ -1,0 +1,35 @@
+name: Auto Merge and Split Arkaprakasha
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'before_marge/*.md'
+      - 'process_arkaprakasha.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-files:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Merge and Split Script
+        run: python process_arkaprakasha.py
+
+      - name: Commit and Push Output Files
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add after_marge/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update files in after_marge" && git push)
