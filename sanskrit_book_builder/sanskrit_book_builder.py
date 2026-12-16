@@ -4,9 +4,76 @@ import markdown
 from weasyprint import HTML
 
 def clean_leftover_stars(html_text):
-    # HTML रूपांतरणानंतरही चुकून राहिलेले *** किंवा ** स्वच्छ करणे
     html_text = re.sub(r'\*{2,3}', '', html_text)
     return html_text
+
+def apply_short_forms(text):
+    # लिंग आणि वचन यांसाठी संक्षिप्त रूपे लागू करणे
+    replacements = [
+        ("पुल्लिंगी", "पु."),
+        ("स्त्रीलिंगी", "स्त्री."),
+        ("नपुंसकलिंगी", "नपुं."),
+        ("एकवचनी", "ए.व."),
+        ("द्विवचनी", "द्वि.व."),
+        ("अनेकवचनी", "अ.व."),
+        ("एकवचन", "ए.व."),
+        ("द्विवचन", "द्वि.व."),
+        ("अनेकवचन", "अ.व.")
+    ]
+    for full_word, short_word in replacements:
+        text = text.replace(full_word, short_word)
+    return text
+
+def parse_vachan_to_row(raw_line):
+    line = raw_line.lstrip('*').strip()
+    
+    # अर्थ वेगळा करणे
+    meaning = ""
+    meaning_match = re.search(r'\(?अर्थ\s*[:\-]?\s*(.*?)\)?$', line)
+    if meaning_match:
+        meaning = meaning_match.group(1).replace('*', '').replace('(', '').replace(')', '').strip()
+        meaning = meaning.replace('->', ' ➔ ').replace('<-', ' ⬅ ')
+        main_part = line[:meaning_match.start()].strip().rstrip('—').rstrip('-').strip()
+    else:
+        main_part = line
+
+    # लिंग/प्रकार शोधणे आणि शॉर्ट फॉर्म देणे
+    gender_match = re.search(r'\((पुल्लिंगी|स्त्रीलिंगी|नपुंसकलिंगी|विध्यर्थ|वर्तमानकाळ).*?\)', main_part)
+    raw_gender = gender_match.group(1) if gender_match else ""
+    
+    gender_map = {
+        "पुल्लिंगी": "पु.",
+        "स्त्रीलिंगी": "स्त्री.",
+        "नपुंसकलिंगी": "नपुं.",
+        "विध्यर्थ": "विध्यर्थ",
+        "वर्तमानकाळ": "वर्तमान"
+    }
+    gender_short = gender_map.get(raw_gender, "—")
+
+    # बाणांनुसार (-> किंवा <-) शब्दांचे तुकडे करणे
+    if '<-' in main_part:
+        parts = [p.strip() for p in main_part.split('<-')]
+        parts.reverse()
+    else:
+        parts = [p.strip() for p in main_part.split('->')]
+
+    clean_words = []
+    for p in parts:
+        w = re.sub(r'\(.*?\)', '', p).replace('*', '').strip()
+        if w:
+            clean_words.append(w)
+
+    ekvachan = clean_words[0] if len(clean_words) >= 1 else "—"
+    dwivachan = clean_words[1] if len(clean_words) == 3 else "—"
+    anekvachan = clean_words[-1] if len(clean_words) >= 2 else "—"
+
+    return {
+        "ek": ekvachan,
+        "dwi": dwivachan,
+        "anek": anekvachan,
+        "gender": gender_short,
+        "meaning": meaning if meaning else "—"
+    }
 
 def build_sanskrit_books():
     base_dir = os.path.dirname(os.path.abspath(__file__))
@@ -22,7 +89,7 @@ def build_sanskrit_books():
     with open(input_file, 'r', encoding='utf-8') as f:
         content = f.read()
 
-    vachan_data, sandhi_data, kriya_data = [], [], []
+    vachan_rows, sandhi_data, kriya_data = [], [], []
     seen_vachan, seen_sandhi, seen_kriya = set(), set(), set()
 
     sections = re.split(r'---|(?=##\s*थोडक्यात व्याकरण)', content)
@@ -37,9 +104,11 @@ def build_sanskrit_books():
             for line in vachan_match.group(1).strip().split('\n'):
                 clean = line.strip()
                 if clean.startswith('*') and ('->' in clean or '<-' in clean):
-                    if clean not in seen_vachan:
-                        seen_vachan.add(clean)
-                        vachan_data.append(clean)
+                    row = parse_vachan_to_row(clean)
+                    unique_key = f"{row['ek']}_{row['anek']}"
+                    if unique_key not in seen_vachan and row['ek'] != "—":
+                        seen_vachan.add(unique_key)
+                        vachan_rows.append(row)
 
         # २. संधी नियम
         sandhi_match = re.search(r'\*\s+\*\*संधी नियम.*?\n(.*?)(?=\*\s+\*\*क्रियापदे|\Z)', sec, re.DOTALL)
@@ -70,7 +139,7 @@ def build_sanskrit_books():
                             clean_l = l.lstrip('*').strip()
                             clean_block_lines.append(f"  * {clean_l}")
                     
-                    final_block = "\n".join(clean_block_lines)
+                    final_block = apply_short_forms("\n".join(clean_block_lines))
                     sandhi_key = re.sub(r'\s+', ' ', first_line)
                     if sandhi_key not in seen_sandhi:
                         seen_sandhi.add(sandhi_key)
@@ -85,15 +154,12 @@ def build_sanskrit_books():
                     key = clean.split(':')[0].strip()
                     if key not in seen_kriya:
                         seen_kriya.add(key)
-                        kriya_data.append(clean)
+                        kriya_data.append(apply_short_forms(clean))
 
     # ४. सराव स्वाध्याय
     quiz_questions = []
-    for item in vachan_data[:10]:
-        parts = item.split('->')
-        if len(parts) >= 2:
-            q_word = parts[0].replace('*', '').strip()
-            quiz_questions.append(f"**{q_word}** या शब्दाचे अनेकवचन रूप लिहा: ___________________")
+    for row in vachan_rows[:10]:
+        quiz_questions.append(f"**{row['ek']}** या शब्दाचे अ.व. रूप लिहा: ___________________")
 
     for block in sandhi_data[:10]:
         first_line = block.split('\n')[0]
@@ -101,23 +167,35 @@ def build_sanskrit_books():
         if match:
             quiz_questions.append(f"संधी एकत्र करा: **{match.group(2)}** = ___________________")
 
-    # ५. स्वच्छ Markdown (.md) फाईल तयार करणे
+    short_legend = "**संक्षिप्त रूपे:** **पु.** = पुल्लिंगी | **स्त्री.** = स्त्रीलिंगी | **नपुं.** = नपुंसकलिंगी | **ए.व.** = एकवचन | **द्वि.व.** = द्विवचन | **अ.व.** = अनेकवचन"
+
+    # ५. Markdown (.md) टेबल तयार करणे
+    md_table_lines = [
+        "| ए.व. | द्वि.व. | अ.व. | लिंग | मराठी अर्थ |\n",
+        "| :--- | :--- | :--- | :---: | :--- |\n"
+    ]
+    for r in vachan_rows:
+        md_table_lines.append(f"| **{r['ek']}** | {r['dwi']} | **{r['anek']}** | **{r['gender']}** | {r['meaning']} |\n")
+
     md_lines = [
         "# सोपे संस्कृत व्याकरण (मराठीतून संस्कृत शिका)\n\n",
-        "> **प्रस्तावना:** हे पुस्तक केवळ मराठी भाषा समजणाऱ्या वाचकांसाठी अत्यंत सोप्या पद्धतीने तयार केले आहे.\n\n",
+        "> **प्रस्तावना:** हे पुस्तक केवळ मराठी भाषा समजणाऱ्या वाचकांसाठी अत्यंत सोप्या पद्धतीने तयार केले आहे.\n",
+        f"> {short_legend}\n\n",
         "## अनुक्रमणिका\n\n",
-        "* **धडा १:** शब्दांचे वचन बदलणे (एकवचन, द्विवचन आणि अनेकवचन)\n",
+        "* **धडा १:** शब्दांचे वचन बदलणे (ए.व., द्वि.व. आणि अ.व.)\n",
         "* **धडा २:** जोडशब्द आणि संधीचे सोपे नियम\n",
         "* **धडा ३:** क्रियापदे, काळ आणि न बदलणारे शब्द\n",
         "* **धडा ४:** सराव स्वाध्याय (उजळणी प्रश्नसंच)\n\n---\n\n",
-        "## धडा १: शब्दांचे वचन बदलणे (एकवचन, द्विवचन आणि अनेकवचन)\n\n",
-        "संस्कृतमध्ये 'एक' (एकवचन), 'दोघे' (द्विवचन) आणि 'अनेक' (अनेकवचन) असे तीन प्रकार असतात. खालील उदाहरणांवरून शब्दांच्या शेवटी होणारा बदल पहा:\n\n"
+        "## धडा १: शब्दांचे वचन बदलणे (ए.व., द्वि.व. आणि अ.व.)\n\n",
+        "संस्कृतमध्ये 'एक' (ए.व.), 'दोघे' (द्वि.व.) आणि 'अनेक' (अ.व.) असे तीन प्रकार असतात. खालील तक्त्यावरून शब्दांच्या शेवटी होणारा बदल पहा:\n\n"
     ]
-    md_lines.extend([f"{line}\n" for line in vachan_data])
+    md_lines.extend(md_table_lines)
+    md_lines.append(f"\n> {short_legend}\n")
     md_lines.extend(["\n---\n\n## धडा २: जोडशब्द आणि संधीचे सोपे नियम\n\n"])
     md_lines.extend([f"{block}\n\n" for block in sandhi_data])
     md_lines.extend(["\n---\n\n## धडा ३: क्रियापदे, काळ आणि न बदलणारे शब्द\n\n"])
     md_lines.extend([f"{line}\n" for line in kriya_data])
+    md_lines.append(f"\n> {short_legend}\n")
     md_lines.extend(["\n---\n\n## धडा ४: सराव स्वाध्याय (तुमची उजळणी)\n\n"])
     md_lines.extend([f"1. {q}\n" for q in quiz_questions])
 
@@ -125,8 +203,36 @@ def build_sanskrit_books():
     with open(md_output, 'w', encoding='utf-8') as f:
         f.write(full_md_text)
 
-    # ६. PDF साठी HTML आणि CSS (UI)
-    vachan_html = markdown.markdown("\n".join(vachan_data))
+    # ६. PDF साठी HTML टेबल आणि प्रत्येक पानाच्या तळाशी (Footer) शॉर्ट फॉर्म अर्थ
+    html_table_rows = []
+    for r in vachan_rows:
+        html_table_rows.append(f"""
+        <tr>
+            <td><strong>{r['ek']}</strong></td>
+            <td>{r['dwi']}</td>
+            <td><strong>{r['anek']}</strong></td>
+            <td style="text-align: center;"><span class="badge">{r['gender']}</span></td>
+            <td>{r['meaning']}</td>
+        </tr>
+        """)
+    
+    vachan_table_html = f"""
+    <table>
+        <thead>
+            <tr>
+                <th>ए.व.</th>
+                <th>द्वि.व.</th>
+                <th>अ.व.</th>
+                <th style="text-align: center;">लिंग</th>
+                <th>मराठी अर्थ</th>
+            </tr>
+        </thead>
+        <tbody>
+            {"".join(html_table_rows)}
+        </tbody>
+    </table>
+    """
+
     kriya_html = markdown.markdown("\n".join(kriya_data))
     quiz_html = markdown.markdown("\n".join([f"1. {q}" for q in quiz_questions]))
 
@@ -144,25 +250,35 @@ def build_sanskrit_books():
         <style>
             @page {{
                 size: A4;
-                margin: 2cm 1.8cm;
+                margin: 1.8cm 1.5cm 2.2cm 1.5cm;
                 @top-right {{
                     content: "सोपे संस्कृत व्याकरण";
                     font-family: 'Noto Sans Devanagari', sans-serif;
                     font-size: 9pt;
                     color: #7f8c8d;
                 }}
-                @bottom-center {{
-                    content: "पान क्रमांक " counter(page);
+                @bottom-left {{
+                    content: "पु.=पुल्लिंगी | स्त्री.=स्त्रीलिंगी | नपुं.=नपुंसकलिंगी | ए.व.=एकवचन | द्वि.व.=द्विवचन | अ.व.=अनेकवचन";
                     font-family: 'Noto Sans Devanagari', sans-serif;
-                    font-size: 9pt;
-                    color: #7f8c8d;
+                    font-size: 7.5pt;
+                    color: #5b2c6f;
+                    background-color: #f4ecf7;
+                    padding: 3px 6px;
+                    border-radius: 3px;
+                }}
+                @bottom-right {{
+                    content: "पान " counter(page);
+                    font-family: 'Noto Sans Devanagari', sans-serif;
+                    font-size: 8.5pt;
+                    font-weight: bold;
+                    color: #2c3e50;
                 }}
             }}
             body {{
                 font-family: 'Noto Sans Devanagari', sans-serif;
-                line-height: 1.7;
+                line-height: 1.6;
                 color: #2c3e50;
-                font-size: 11pt;
+                font-size: 10.5pt;
             }}
             h1 {{
                 text-align: center;
@@ -184,6 +300,42 @@ def build_sanskrit_books():
                 border-left: 4px solid #f1c40f;
                 padding: 10px 15px;
                 margin: 20px 0;
+            }}
+            table {{
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 15px;
+                font-size: 10pt;
+            }}
+            thead {{
+                display: table-header-group;
+            }}
+            th {{
+                background-color: #8e44ad;
+                color: #ffffff;
+                text-align: left;
+                padding: 10px 8px;
+                border: 1px solid #7d3c98;
+            }}
+            td {{
+                padding: 8px;
+                border: 1px solid #d5dbdb;
+                vertical-align: top;
+            }}
+            tr:nth-child(even) {{
+                background-color: #f8f9f9;
+            }}
+            tr {{
+                page-break-inside: avoid;
+            }}
+            .badge {{
+                background-color: #ebdef0;
+                color: #5b2c6f;
+                padding: 2px 8px;
+                border-radius: 4px;
+                font-size: 9pt;
+                font-weight: bold;
+                display: inline-block;
             }}
             .sandhi-card {{
                 background-color: #f8f9f9;
@@ -210,16 +362,16 @@ def build_sanskrit_books():
         
         <h2>अनुक्रमणिका</h2>
         <ul>
-            <li><strong>धडा १:</strong> शब्दांचे वचन बदलणे (एकवचन, द्विवचन आणि अनेकवचन)</li>
+            <li><strong>धडा १:</strong> शब्दांचे वचन बदलणे (ए.व., द्वि.व. आणि अ.व.)</li>
             <li><strong>धडा २:</strong> जोडशब्द आणि संधीचे सोपे नियम</li>
             <li><strong>धडा ३:</strong> क्रियापदे, काळ आणि न बदलणारे शब्द</li>
             <li><strong>धडा ४:</strong> सराव स्वाध्याय (उजळणी प्रश्नसंच)</li>
         </ul>
 
         <div class="page-break"></div>
-        <h2>धडा १: शब्दांचे वचन बदलणे (एकवचन, द्विवचन आणि अनेकवचन)</h2>
-        <p>संस्कृतमध्ये 'एक' (एकवचन), 'दोघे' (द्विवचन) आणि 'अनेक' (अनेकवचन) असे तीन प्रकार असतात. खालील उदाहरणांवरून शब्दांच्या शेवटी होणारा बदल पहा:</p>
-        {vachan_html}
+        <h2>धडा १: शब्दांचे वचन बदलणे (ए.व., द्वि.व. आणि अ.व.)</h2>
+        <p>संस्कृतमध्ये 'एक' (ए.व.), 'दोघे' (द्वि.व.) आणि 'अनेक' (अ.व.) असे तीन प्रकार असतात. खालील तक्त्यावरून शब्दांच्या शेवटी होणारा बदल पहा:</p>
+        {vachan_table_html}
 
         <div class="page-break"></div>
         <h2>धडा २: जोडशब्द आणि संधीचे सोपे नियम</h2>
@@ -241,7 +393,7 @@ def build_sanskrit_books():
     
     final_clean_html = clean_leftover_stars(styled_html)
     HTML(string=final_clean_html).write_pdf(pdf_output)
-    print(f"यशस्वी! स्वच्छ PDF आणि MD तयार झाले आहेत.")
+    print(f"यशस्वी! सर्व शॉर्ट फॉर्म्स आणि फूटर स्पष्टीकरणासह PDF आणि MD तयार झाले आहेत.")
 
 if __name__ == "__main__":
     build_sanskrit_books()
