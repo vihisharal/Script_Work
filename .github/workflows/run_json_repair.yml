@@ -4,7 +4,7 @@ on:
   workflow_dispatch: # यामुळे तुम्ही 'Run workflow' बटणाने कधीही स्क्रिप्ट रन करू शकता
   push:
     paths:
-      - '**.json'
+      - 'json_repair_marge/**.json'
       - '!all_merge_valid.json' # नवीन फाईल तयार झाल्यावर पुन्हा लूप लागू नये म्हणून
 
 permissions:
