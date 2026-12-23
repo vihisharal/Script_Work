@@ -1,0 +1,37 @@
+name: Repair and Merge JSON
+
+on:
+  workflow_dispatch: # यामुळे तुम्ही 'Run workflow' बटणाने कधीही स्क्रिप्ट रन करू शकता
+  push:
+    paths:
+      - '**.json'
+      - '!all_merge_valid.json' # नवीन फाईल तयार झाल्यावर पुन्हा लूप लागू नये म्हणून
+
+permissions:
+  contents: write # रिपॉझिटरीमध्ये नवीन फाईल सेव्ह करण्याची परवानगी
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: रिपॉझिटरी कोड डाउनलोड करा
+        uses: actions/checkout@v4
+
+      - name: Python सेटअप करा
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: json-repair लायब्ररी इन्स्टॉल करा
+        run: pip install json-repair
+
+      - name: JSON स्क्रिप्ट रन करा
+        run: python json_script.py
+
+      - name: नवीन all_merge_valid.json फाईल सेव्ह (Commit) करा
+        run: |
+          git config --local user.email "github-actions[bot]@github.com"
+          git config --local user.name "github-actions[bot]"
+          git add all_merge_valid.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update all_merge_valid.json" && git push)
