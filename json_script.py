@@ -67,4 +67,4 @@ def merge_and_repair_json(input_folder=".", output_filename="all_merge_valid.jso
 
 if __name__ == "__main__":
     # सध्याच्या फोल्डरमधील सर्व फाईल्स एकत्र करण्यासाठी:
-    merge_and_repair_json(input_folder="./json_repair_marge/", output_filename="./json_repair_marge/all_merge_valid.json")
+    merge_and_repair_json(input_folder="./json_repair_marge/", output_filename="all_merge_valid.json")
