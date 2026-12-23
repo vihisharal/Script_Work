@@ -1,0 +1,1622 @@
+{
+  "पक्व": {
+    "lemma": "पक्व",
+    "default": {
+      "meaning": "शिजलेले / पिकलेले / परिपक्व",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["पक्वः", "पक्वा", "पक्वम्", "सुपक्वम्"],
+    "senses": [
+      {
+        "meaning": "अग्नीवर योग्य रीतीने शिजवलेले औषध किंवा पिकलेले फळ व गळू",
+        "domain": "आयुर्वेद / निर्माणविधी",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["आम", "पच्", "अग्नि", "विद्रधि", "फल"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "आम": {
+    "lemma": "आम",
+    "default": {
+      "meaning": "कच्चे / न पचलेले (अपक्व अन्नरस)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["आमः", "आमम्", "आमेन", "अपक्वम्"],
+    "senses": [
+      {
+        "meaning": "मंदाग्नीमुळे अन्नाचे योग्य पचन न होता तयार होणारा विषारी चिकट रस (जो सर्व रोगांचे मूळ आहे)",
+        "domain": "आयुर्वेद / रोगनिदान",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["पक्व", "आमवात", "आमातिसार", "पाचनगण", "मन्दाग्नि"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "दृढ": {
+    "lemma": "दृढ",
+    "default": {
+      "meaning": "मजबूत / घट्ट / स्थिर",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["दृढः", "दृढा", "दृढम्", "सुदृढम्"],
+    "senses": [
+      {
+        "meaning": "मजबूत झालेले दात, सांधे किंवा घट्ट बंद केलेले यंत्राचे तोंड",
+        "domain": "आयुर्वेद / चिकित्सा",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["दन्तदृढीकरण", "सन्धिबन्धन", "बल", "स्थिर"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "स्थिर": {
+    "lemma": "स्थिर",
+    "default": {
+      "meaning": "निश्चल / टिकणारे / शांत",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["स्थिरः", "स्थिरा", "स्थिरम्", "अचलम्"],
+    "senses": [
+      {
+        "meaning": "चंचलता जाऊन स्थिर झालेले मन, गर्भ किंवा पारा",
+        "domain": "आयुर्वेद / द्रव्यगुण",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["दृढ", "पारद", "गर्भ", "स्था"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "उत्तम": {
+    "lemma": "उत्तम",
+    "default": {
+      "meaning": "सर्वोत्कृष्ट / सर्वात चांगले / वरचे",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["उत्तमः", "उत्तमा", "उत्तमम्", "वरम्"],
+    "senses": [
+      {
+        "meaning": "गुणांनी सर्वश्रेष्ठ असलेले औषध किंवा प्रथम प्रतीची मात्रा",
+        "domain": "व्याकरण / विशेषण",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["मध्यम", "अधम", "प्रशस्त", "द्रव्य"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "मध्यम": {
+    "lemma": "मध्यम",
+    "default": {
+      "meaning": "मध्यम / मधले / साधारण",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["मध्यमः", "मध्यमा", "मध्यमम्"],
+    "senses": [
+      {
+        "meaning": "मध्यम अग्नी, मध्यम मात्रा किंवा दोन भागांच्या मधील भाग",
+        "domain": "आयुर्वेद / मानपरिभाषा",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["उत्तम", "अधम", "अग्नि", "मात्रा"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "अधम": {
+    "lemma": "अधम",
+    "default": {
+      "meaning": "कनिष्ठ / खालच्या प्रतीचे / कमी",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["अधमः", "अधमा", "अधमम्", "कनिष्ठम्"],
+    "senses": [
+      {
+        "meaning": "कनिष्ठ मात्रा किंवा तळाचा भाग",
+        "domain": "आयुर्वेद / मानपरिभाषा",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["उत्तम", "मध्यम", "मात्रा"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "स्वेद्य": {
+    "lemma": "स्विद्",
+    "default": {
+      "meaning": "वाफ देणे / शेकणे (स्वेदन करणे)",
+      "pos": "verb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["स्वेदयेत्", "स्विन्नम्", "स्वेदयित्वा", "स्वेदनम्"],
+    "senses": [
+      {
+        "meaning": "दोलायंत्रात औषधी वाफेने खनिज किंवा शरीराचा भाग शेकावा (विधिलिंग लकार - स्वेदयेत्)",
+        "domain": "आयुर्वेद / रसशास्त्र",
+        "pos": "verb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["स्वेद", "दोलायन्त्र", "वाष्प", "शोधन"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "आप्लु": {
+    "lemma": "आप्लु",
+    "default": {
+      "meaning": "पूर्णपणे बुडवणे / भिजवून ठेवणे",
+      "pos": "verb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["आप्लावयेत्", "आप्लुतम्", "निमज्जयेत्"],
+    "senses": [
+      {
+        "meaning": "औषधी द्रव्ये पाण्यात किंवा रसात पूर्णपणे बुडवून ठेवावीत (विधिलिंग लकार)",
+        "domain": "आयुर्वेद / निर्माणविधी",
+        "pos": "verb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["जल", "सिच्", "रात्रि", "कलश"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "धृ": {
+    "lemma": "धृ",
+    "default": {
+      "meaning": "धारण करणे / तोंडात धरणे / ठेवणे",
+      "pos": "verb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["धारयेत्", "धृत्वा", "ध्रियते", "धारणम्"],
+    "senses": [
+      {
+        "meaning": "तोंडात औषधी गोळी किंवा गंडूष धारण करावा अथवा यंत्र अंगावर बांधावे (धारयेत्)",
+        "domain": "आयुर्वेद / चिकित्सा",
+        "pos": "verb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["गण्डूष", "वटी", "मुख", "रक्षा"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "नश्": {
+    "lemma": "नश्",
+    "default": {
+      "meaning": "नष्ट होणे / नाहीसे होणे",
+      "pos": "verb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["नश्यति", "नश्येत्", "प्रणश्यति", "नष्टम्"],
+    "senses": [
+      {
+        "meaning": "आजार किंवा वेदना पूर्णपणे नाहीशी होते (नश्यति)",
+        "domain": "आयुर्वेद / फलश्रुति",
+        "pos": "verb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["रोग", "हन्", "अचिरात्", "सद्यः", "संशय"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "वृध्": {
+    "lemma": "वृध्",
+    "default": {
+      "meaning": "वाढणे / प्रदीप्त होणे",
+      "pos": "verb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["वर्धते", "वर्धयेत्", "वृद्धः", "प्रवर्धते"],
+    "senses": [
+      {
+        "meaning": "जठराग्नी, बळ, बुद्धी किंवा आयुष्य वाढते (वर्धते)",
+        "domain": "आयुर्वेद / फलश्रुति",
+        "pos": "verb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["बल", "अग्नि", "बुद्धि", "आयुः", "शुक्र"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "आयुस्": {
+    "lemma": "आयुस्",
+    "default": {
+      "meaning": "आयुष्य / जीवनकाळ",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["आयुः", "आयुषा", "आयुषः", "आयुष्यम्"],
+    "senses": [
+      {
+        "meaning": "शरीर, इंद्रिये, मन आणि आत्मा यांचा संयोग अर्थात जीवनकाळ (रसायनाने वाढणारे आयुष्य)",
+        "domain": "आयुर्वेद / स्वस्थवृत्त",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["रसायन", "वर्ष", "जीव्", "बल", "सुवर्ण"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "आरोग्य": {
+    "lemma": "आरोग्य",
+    "default": {
+      "meaning": "निरोगीपणा / उत्तम स्वास्थ्य",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["आरोग्यम्", "आरोग्येन", "नीरोगः"],
+    "senses": [
+      {
+        "meaning": "रोगांचा अभाव आणि दोष-धातूंची समतोल अवस्था",
+        "domain": "आयुर्वेद / फलश्रुति",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["सुख", "रोग", "लभ्", "रसायन"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "किम्": {
+    "lemma": "किम्",
+    "default": {
+      "meaning": "काय / कोण / कोणते (प्रश्नार्थक सर्वनाम)",
+      "pos": "pronoun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["कः", "का", "किम्", "केन", "कस्य", "किञ्चित्"],
+    "senses": [
+      {
+        "meaning": "प्रश्न विचारण्यासाठी किंवा अनिश्चितता दाखवण्यासाठी वापरले जाणारे सर्वनाम ('किञ्चित्' = थोडेसे)",
+        "domain": "व्याकरण / सर्वनाम",
+        "pos": "pronoun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["कथम्", "वद्", "मन्दोदरी"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "एतत्": {
+    "lemma": "एतत्",
+    "default": {
+      "meaning": "हा / ही / हे (जवळचे दर्शक सर्वनाम)",
+      "pos": "pronoun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["एषः", "एषा", "एतत्", "एतेन", "एतस्य", "एतानि"],
+    "senses": [
+      {
+        "meaning": "आत्ताच सांगितलेला हा योग किंवा हा अर्क ('एतत् सर्वम्' = हे सर्व)",
+        "domain": "व्याकरण / सर्वनाम",
+        "pos": "pronoun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["इदम्", "तत्", "सर्व", "योग", "अर्क"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "स्व": {
+    "lemma": "स्व",
+    "default": {
+      "meaning": "स्वतःचे / आपले",
+      "pos": "pronoun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["स्वः", "स्वा", "स्वम्", "स्वेन", "स्वकीयम्"],
+    "senses": [
+      {
+        "meaning": "स्वतःच्या रसाने किंवा स्वतःच्या प्रमाणाने (उदा. स्वरस = स्वतःचा रस)",
+        "domain": "व्याकरण / सर्वनाम",
+        "pos": "pronoun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["रस", "प्रमाण", "अङ्ग"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "सम्यक्": {
+    "lemma": "सम्यक्",
+    "default": {
+      "meaning": "चांगल्या प्रकारे / योग्य रीतीने / पूर्णपणे",
+      "pos": "adverb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["सम्यक्", "सम्यग्", "सुष्ठु"],
+    "senses": [
+      {
+        "meaning": "कोणतीही त्रुटी न ठेवता योग्य रीतीने घोटणे किंवा शिजवणे",
+        "domain": "व्याकरण / अव्यय",
+        "pos": "adverb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["मर्दयेत्", "पाचयेत्", "शोधयेत्", "सिद्ध"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "मुहुः": {
+    "lemma": "मुहुः",
+    "default": {
+      "meaning": "वारंवार / पुन्हा पुन्हा",
+      "pos": "adverb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["मुहुः", "मुहुर्मुहुः", "वारंवारम्"],
+    "senses": [
+      {
+        "meaning": "एकच प्रक्रिया अनेक वेळा करणे (उदा. पुन्हा पुन्हा बुडवून विझवणे)",
+        "domain": "व्याकरण / अव्यय",
+        "pos": "adverb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["पुनः", "निर्वापण", "भावना", "क्षालयेत्"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "अत्रैव": {
+    "lemma": "उक्त",
+    "default": {
+      "meaning": "सांगितलेले / कथन केलेले",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["उक्तः", "उक्ता", "उक्तम्", "प्रोक्तम्", "यथोक्तम्"],
+    "senses": [
+      {
+        "meaning": "शास्त्रामध्ये किंवा मागील श्लोकात सांगितलेला विधी ('यथोक्तम्' = सांगितल्याप्रमाणे)",
+        "domain": "साहित्य / ग्रंथशैली",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["यथा", "इति", "विधि", "तन्त्र"]
+      }
+    ],
+    "sandhi_exceptions": []
+  }
+}
+
+
+{
+  "क्षुधा": {
+    "lemma": "क्षुधा",
+    "default": {
+      "meaning": "भूक (जठराग्नीची प्रवृत्ती)",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["क्षुधा", "क्षुधाम्", "क्षुधया", "क्षुधयाः", "बुभुक्षा"],
+    "senses": [
+      {
+        "meaning": "अन्न खाण्याची नैसर्गिक इच्छा (भूक)",
+        "domain": "आयुर्वेद / शरीरक्रिया",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["अग्नि", "दीपन", "पिपासा", "भोजन"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "पिपासा": {
+    "lemma": "पिपासा",
+    "default": {
+      "meaning": "तहान (पाणी पिण्याची इच्छा)",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["पिपासा", "पिपासाम्", "पिपासया", "तृषा"],
+    "senses": [
+      {
+        "meaning": "शरीरात जलतत्त्व कमी झाल्यावर पाणी पिण्याची होणारी तीव्र इच्छा",
+        "domain": "आयुर्वेद / शरीरक्रिया",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["क्षुधा", "जल", "तृष्णा", "दाह"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "वर्ज्य": {
+    "lemma": "वर्ज्य",
+    "default": {
+      "meaning": "टाळावे / वर्ज्य करावे (निषिद्ध)",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["वर्ज्यः", "वर्ज्या", "वर्ज्यम्", "वर्जयेत्", "विवर्जयेत्"],
+    "senses": [
+      {
+        "meaning": "औषध सेवन करताना जे अन्न किंवा आचरण टाळावे (अपथ्य)",
+        "domain": "आयुर्वेद / चिकित्सा",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["पथ्य", "अपथ्य", "अम्ल", "लवण", "सेव्"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "अति": {
+    "lemma": "अति",
+    "default": {
+      "meaning": "अतिशय / खूप / मर्यादेबाहेर",
+      "pos": "adverb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["अति", "अत्यन्तम्", "अतीव"],
+    "senses": [
+      {
+        "meaning": "कोणत्याही गुणाची किंवा प्रमाणाची अतिवृद्धी दर्शवणारे अव्यय",
+        "domain": "व्याकरण / अव्यय",
+        "pos": "adverb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["उष्ण", "शीत", "दोष", "बल"]
+      }
+    ],
+    "sandhi_exceptions": [
+      {
+        "combined": "अत्यन्तम्",
+        "split": "अति + अन्तम्",
+        "rule": "यण् संधी"
+      }
+    ]
+  },
+  "सदा": {
+    "lemma": "सदा",
+    "default": {
+      "meaning": "नेहमी / सर्वकाळ / नित्य",
+      "pos": "adverb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["सदा", "सर्वदा", "नित्यम्", "सततम्"],
+    "senses": [
+      {
+        "meaning": "नियमितपणे किंवा कायमस्वरूपी ('सदा सुखी' = नेहमी सुखी राहतो)",
+        "domain": "व्याकरण / अव्यय",
+        "pos": "adverb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["सुख", "जीव्", "प्रत्यहम्", "सेव्"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "प्रमाद": {
+    "lemma": "प्रमाद",
+    "default": {
+      "meaning": "चूक / निष्काळजीपणा / भ्रम",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["प्रमादः", "प्रमादम्", "प्रमादेन", "प्रमादात्"],
+    "senses": [
+      {
+        "meaning": "औषध तयार करताना किंवा मात्रा घेताना होणारी अनवधानाने चूक",
+        "domain": "आयुर्वेद / निर्माणविधी",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["विधि", "मात्रा", "विष", "दोष"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "शङ्का": {
+    "lemma": "शङ्का",
+    "default": {
+      "meaning": "शंका / भीती / संशय",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["शङ्का", "शङ्काम्", "निःशङ्कम्", "विशङ्कः"],
+    "senses": [
+      {
+        "meaning": "औषधाच्या परिणामाबद्दल मनात येणारी शंका ('निःशङ्कम्' = निःशंकपणे)",
+        "domain": "साहित्य / फलश्रुति",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["संशय", "न", "पिबेत्", "सेव्"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "सत्वरम्": {
+    "lemma": "सत्वरम्",
+    "default": {
+      "meaning": "त्वरेने / लगेच / तात्काळ",
+      "pos": "adverb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["सत्वरम्", "त्वरितम्", "आशु"],
+    "senses": [
+      {
+        "meaning": "विलंब न लावता लगेचच रोग बरा होतो हे सांगणारे अव्यय",
+        "domain": "आयुर्वेद / फलश्रुति",
+        "pos": "adverb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["अचिरात्", "सद्यः", "हन्", "नश्"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "द्रव": {
+    "lemma": "द्रव",
+    "default": {
+      "meaning": "पातळ पदार्थ / रस / द्रव",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["द्रवः", "द्रवम्", "द्रवेण", "द्रवद्रव्यम्"],
+    "senses": [
+      {
+        "meaning": "पाणी, दूध, मध, तेल, तूप, काढा किंवा अर्क यांसारखे प्रवाही पदार्थ",
+        "domain": "आयुर्वेद / द्रव्यगुण",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["जल", "अर्क", "स्नेह", "गालयेत्"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "स्नेह": {
+    "lemma": "स्नेह",
+    "default": {
+      "meaning": "तूप, तेल, वसा आणि मज्जा (चतुःस्नेह)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["स्नेहः", "स्नेहम्", "स्नेहेन", "चतुःस्नेहः"],
+    "senses": [
+      {
+        "meaning": "शरीराला स्निग्धता देणारे तूप, तेल, वसा व मज्जा हे चार स्नेह पदार्थ",
+        "domain": "आयुर्वेद / द्रव्यगुण",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["घृत", "तैल", "वसा", "स्निग्ध"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "प्रक्षेप": {
+    "lemma": "प्रक्षेप",
+    "default": {
+      "meaning": "वरतून टाकण्याचे सुगंधी किंवा पाचक चूर्ण",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["प्रक्षेपः", "प्रक्षेपम्", "प्रक्षेपेण", "प्रक्षेपद्रव्यम्"],
+    "senses": [
+      {
+        "meaning": "अर्क, काढा किंवा पाक तयार झाल्यावर त्यात वरतून मिसळले जाणारे चूर्ण",
+        "domain": "आयुर्वेद / भैषज्यकल्पना",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["क्षिप्", "चूर्ण", "चातुर्जात", "त्रिकटु", "मधु"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "कषायकल्पना": {
+    "lemma": "कषायकल्पना",
+    "default": {
+      "meaning": "औषध तयार करण्याच्या पाच पद्धती (स्वरस, कल्क, शृत, शीत, फाण्ट)",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["कषायकल्पना", "पञ्चविधकषायकल्पना"],
+    "senses": [
+      {
+        "meaning": "आयुर्वेदातील औषध निर्माण करण्याच्या पाच मूलभूत कल्पना",
+        "domain": "आयुर्वेद / भैषज्यकल्पना",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["स्वरस", "कल्क", "कषाय", "कल्पना"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "धूम": {
+    "lemma": "धूम",
+    "default": {
+      "meaning": "धूर / औषधी धूर (धूमपान)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["धूमः", "धूमम्", "धूमेन", "धूमपानम्"],
+    "senses": [
+      {
+        "meaning": "श्वास, कास व शिरोरोग दूर करण्यासाठी नाकावाटे किंवा तोंडावाटे घेतला जाणारा औषधी धूर",
+        "domain": "आयुर्वेद / चिकित्सा",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["धूप", "कास", "श्वास", "पीनस"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "वाष्प": {
+    "lemma": "वाष्प",
+    "default": {
+      "meaning": "वाफ (अर्कयंत्रातील औषधी बाष्प)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["वाष्पः", "वाष्पम्", "वाष्पेण", "बाष्पः"],
+    "senses": [
+      {
+        "meaning": "यंत्रात उकळणाऱ्या औषधी द्रवातून निघणारी वाफ, जी थंड होऊन अर्क बनते",
+        "domain": "आयुर्वेद / अर्कप्रकाश",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["अर्क", "यन्त्र", "स्रु", "शीत"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "अग्नि": {
+    "lemma": "अग्नि",
+    "default": {
+      "meaning": "विस्तव / अग्नी / जठराग्नी (पचनशक्ती)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["अग्निः", "अग्निम्", "अग्निना", "अग्नौ", "वह्निः", "पावकः"],
+    "senses": [
+      {
+        "meaning": "औषध शिजवण्यासाठी वापरला जाणारा विस्तव किंवा पोटातील पचनशक्ती (जठराग्नी)",
+        "domain": "आयुर्वेद / दोषधातुमल",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["मन्दाग्नि", "तीक्ष्णाग्नि", "पच्", "पुट", "दीपन"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "मृदु": {
+    "lemma": "मृदु",
+    "default": {
+      "meaning": "मऊ / कोमल / सौम्य",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["मृदुः", "मृद्वी", "मृदु", "कोमलम्"],
+    "senses": [
+      {
+        "meaning": "कोमल वनस्पती किंवा सौम्य विरेचन करणारे औषध (मृदुविरेचन)",
+        "domain": "आयुर्वेद / द्रव्यगुण",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["कठिन", "अग्नि", "आरग्वध", "द्रव्य"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "कठिन": {
+    "lemma": "कठिन",
+    "default": {
+      "meaning": "कठीण / टणक / कडक",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["कठिनः", "कठिना", "कठिनम्", "दृढम्"],
+    "senses": [
+      {
+        "meaning": "लाकूड, कठीण मुळे किंवा खनिजे (कठीण द्रव्य वर्ग)",
+        "domain": "आयुर्वेद / द्रव्यगुण",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["मृदु", "काष्ठ", "मूल", "कुट्ट्"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "समस्त": {
+    "lemma": "समस्त",
+    "default": {
+      "meaning": "सर्व / संपूर्ण / एकत्रित",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["समस्तः", "समस्ता", "समस्तम्", "निखिलम्", "अखिलम्"],
+    "senses": [
+      {
+        "meaning": "सर्व प्रकारचे दोष किंवा एकत्रित केलेली सर्व औषधे",
+        "domain": "व्याकरण / विशेषण",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["सर्व", "रोग", "दोष", "द्रव्य"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "कदाचित्": {
+    "lemma": "कदाचित्",
+    "default": {
+      "meaning": "कधीही / केव्हाही",
+      "pos": "adverb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["कदाचित्", "न कदाचित्"],
+    "senses": [
+      {
+        "meaning": "कोणत्याही काळी ('न कदाचित्' = कधीही नाही)",
+        "domain": "व्याकरण / अव्यय",
+        "pos": "adverb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["न", "रोग", "भवति", "पश्यति"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "पश्य": {
+    "lemma": "पश्य",
+    "default": {
+      "meaning": "पहा / लक्षात घे",
+      "pos": "verb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["पश्य", "पश्यत", "अवलोकय"],
+    "senses": [
+      {
+        "meaning": "लक्ष देऊन पहावे (आज्ञार्थ मध्यम पुरुष एकवचन)",
+        "domain": "व्याकरण / धातू",
+        "pos": "verb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["प्रिये", "प्रभो", "कौतुक"]
+      }
+    ],
+    "sandhi_exceptions": []
+  }
+}
+{
+  "पक्व": {
+    "lemma": "पक्व",
+    "default": {
+      "meaning": "शिजलेले / पिकलेले / परिपक्व",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["पक्वः", "पक्वा", "पक्वम्", "सुपक्वम्"],
+    "senses": [
+      {
+        "meaning": "अग्नीवर योग्य रीतीने शिजवलेले औषध किंवा पिकलेले फळ व गळू",
+        "domain": "आयुर्वेद / निर्माणविधी",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["आम", "पच्", "अग्नि", "विद्रधि", "फल"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "आम": {
+    "lemma": "आम",
+    "default": {
+      "meaning": "कच्चे / न पचलेले (अपक्व अन्नरस)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["आमः", "आमम्", "आमेन", "अपक्वम्"],
+    "senses": [
+      {
+        "meaning": "मंदाग्नीमुळे अन्नाचे योग्य पचन न होता तयार होणारा विषारी चिकट रस (जो सर्व रोगांचे मूळ आहे)",
+        "domain": "आयुर्वेद / रोगनिदान",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["पक्व", "आमवात", "आमातिसार", "पाचनगण", "मन्दाग्नि"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "दृढ": {
+    "lemma": "दृढ",
+    "default": {
+      "meaning": "मजबूत / घट्ट / स्थिर",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["दृढः", "दृढा", "दृढम्", "सुदृढम्"],
+    "senses": [
+      {
+        "meaning": "मजबूत झालेले दात, सांधे किंवा घट्ट बंद केलेले यंत्राचे तोंड",
+        "domain": "आयुर्वेद / चिकित्सा",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["दन्तदृढीकरण", "सन्धिबन्धन", "बल", "स्थिर"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "स्थिर": {
+    "lemma": "स्थिर",
+    "default": {
+      "meaning": "निश्चल / टिकणारे / शांत",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["स्थिरः", "स्थिरा", "स्थिरम्", "अचलम्"],
+    "senses": [
+      {
+        "meaning": "चंचलता जाऊन स्थिर झालेले मन, गर्भ किंवा पारा",
+        "domain": "आयुर्वेद / द्रव्यगुण",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["दृढ", "पारद", "गर्भ", "स्था"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "उत्तम": {
+    "lemma": "उत्तम",
+    "default": {
+      "meaning": "सर्वोत्कृष्ट / सर्वात चांगले / वरचे",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["उत्तमः", "उत्तमा", "उत्तमम्", "वरम्"],
+    "senses": [
+      {
+        "meaning": "गुणांनी सर्वश्रेष्ठ असलेले औषध किंवा प्रथम प्रतीची मात्रा",
+        "domain": "व्याकरण / विशेषण",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["मध्यम", "अधम", "प्रशस्त", "द्रव्य"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "मध्यम": {
+    "lemma": "मध्यम",
+    "default": {
+      "meaning": "मध्यम / मधले / साधारण",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["मध्यमः", "मध्यमा", "मध्यमम्"],
+    "senses": [
+      {
+        "meaning": "मध्यम अग्नी, मध्यम मात्रा किंवा दोन भागांच्या मधील भाग",
+        "domain": "आयुर्वेद / मानपरिभाषा",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["उत्तम", "अधम", "अग्नि", "मात्रा"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "अधम": {
+    "lemma": "अधम",
+    "default": {
+      "meaning": "कनिष्ठ / खालच्या प्रतीचे / कमी",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["अधमः", "अधमा", "अधमम्", "कनिष्ठम्"],
+    "senses": [
+      {
+        "meaning": "कनिष्ठ मात्रा किंवा तळाचा भाग",
+        "domain": "आयुर्वेद / मानपरिभाषा",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["उत्तम", "मध्यम", "मात्रा"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "स्वेद्य": {
+    "lemma": "स्विद्",
+    "default": {
+      "meaning": "वाफ देणे / शेकणे (स्वेदन करणे)",
+      "pos": "verb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["स्वेदयेत्", "स्विन्नम्", "स्वेदयित्वा", "स्वेदनम्"],
+    "senses": [
+      {
+        "meaning": "दोलायंत्रात औषधी वाफेने खनिज किंवा शरीराचा भाग शेकावा (विधिलिंग लकार - स्वेदयेत्)",
+        "domain": "आयुर्वेद / रसशास्त्र",
+        "pos": "verb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["स्वेद", "दोलायन्त्र", "वाष्प", "शोधन"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "आप्लु": {
+    "lemma": "आप्लु",
+    "default": {
+      "meaning": "पूर्णपणे बुडवणे / भिजवून ठेवणे",
+      "pos": "verb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["आप्लावयेत्", "आप्लुतम्", "निमज्जयेत्"],
+    "senses": [
+      {
+        "meaning": "औषधी द्रव्ये पाण्यात किंवा रसात पूर्णपणे बुडवून ठेवावीत (विधिलिंग लकार)",
+        "domain": "आयुर्वेद / निर्माणविधी",
+        "pos": "verb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["जल", "सिच्", "रात्रि", "कलश"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "धृ": {
+    "lemma": "धृ",
+    "default": {
+      "meaning": "धारण करणे / तोंडात धरणे / ठेवणे",
+      "pos": "verb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["धारयेत्", "धृत्वा", "ध्रियते", "धारणम्"],
+    "senses": [
+      {
+        "meaning": "तोंडात औषधी गोळी किंवा गंडूष धारण करावा अथवा यंत्र अंगावर बांधावे (धारयेत्)",
+        "domain": "आयुर्वेद / चिकित्सा",
+        "pos": "verb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["गण्डूष", "वटी", "मुख", "रक्षा"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "नश्": {
+    "lemma": "नश्",
+    "default": {
+      "meaning": "नष्ट होणे / नाहीसे होणे",
+      "pos": "verb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["नश्यति", "नश्येत्", "प्रणश्यति", "नष्टम्"],
+    "senses": [
+      {
+        "meaning": "आजार किंवा वेदना पूर्णपणे नाहीशी होते (नश्यति)",
+        "domain": "आयुर्वेद / फलश्रुति",
+        "pos": "verb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["रोग", "हन्", "अचिरात्", "सद्यः", "संशय"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "वृध्": {
+    "lemma": "वृध्",
+    "default": {
+      "meaning": "वाढणे / प्रदीप्त होणे",
+      "pos": "verb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["वर्धते", "वर्धयेत्", "वृद्धः", "प्रवर्धते"],
+    "senses": [
+      {
+        "meaning": "जठराग्नी, बळ, बुद्धी किंवा आयुष्य वाढते (वर्धते)",
+        "domain": "आयुर्वेद / फलश्रुति",
+        "pos": "verb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["बल", "अग्नि", "बुद्धि", "आयुः", "शुक्र"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "आयुस्": {
+    "lemma": "आयुस्",
+    "default": {
+      "meaning": "आयुष्य / जीवनकाळ",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["आयुः", "आयुषा", "आयुषः", "आयुष्यम्"],
+    "senses": [
+      {
+        "meaning": "शरीर, इंद्रिये, मन आणि आत्मा यांचा संयोग अर्थात जीवनकाळ (रसायनाने वाढणारे आयुष्य)",
+        "domain": "आयुर्वेद / स्वस्थवृत्त",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["रसायन", "वर्ष", "जीव्", "बल", "सुवर्ण"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "आरोग्य": {
+    "lemma": "आरोग्य",
+    "default": {
+      "meaning": "निरोगीपणा / उत्तम स्वास्थ्य",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["आरोग्यम्", "आरोग्येन", "नीरोगः"],
+    "senses": [
+      {
+        "meaning": "रोगांचा अभाव आणि दोष-धातूंची समतोल अवस्था",
+        "domain": "आयुर्वेद / फलश्रुति",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["सुख", "रोग", "लभ्", "रसायन"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "किम्": {
+    "lemma": "किम्",
+    "default": {
+      "meaning": "काय / कोण / कोणते (प्रश्नार्थक सर्वनाम)",
+      "pos": "pronoun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["कः", "का", "किम्", "केन", "कस्य", "किञ्चित्"],
+    "senses": [
+      {
+        "meaning": "प्रश्न विचारण्यासाठी किंवा अनिश्चितता दाखवण्यासाठी वापरले जाणारे सर्वनाम ('किञ्चित्' = थोडेसे)",
+        "domain": "व्याकरण / सर्वनाम",
+        "pos": "pronoun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["कथम्", "वद्", "मन्दोदरी"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "एतत्": {
+    "lemma": "एतत्",
+    "default": {
+      "meaning": "हा / ही / हे (जवळचे दर्शक सर्वनाम)",
+      "pos": "pronoun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["एषः", "एषा", "एतत्", "एतेन", "एतस्य", "एतानि"],
+    "senses": [
+      {
+        "meaning": "आत्ताच सांगितलेला हा योग किंवा हा अर्क ('एतत् सर्वम्' = हे सर्व)",
+        "domain": "व्याकरण / सर्वनाम",
+        "pos": "pronoun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["इदम्", "तत्", "सर्व", "योग", "अर्क"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "स्व": {
+    "lemma": "स्व",
+    "default": {
+      "meaning": "स्वतःचे / आपले",
+      "pos": "pronoun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["स्वः", "स्वा", "स्वम्", "स्वेन", "स्वकीयम्"],
+    "senses": [
+      {
+        "meaning": "स्वतःच्या रसाने किंवा स्वतःच्या प्रमाणाने (उदा. स्वरस = स्वतःचा रस)",
+        "domain": "व्याकरण / सर्वनाम",
+        "pos": "pronoun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["रस", "प्रमाण", "अङ्ग"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "सम्यक्": {
+    "lemma": "सम्यक्",
+    "default": {
+      "meaning": "चांगल्या प्रकारे / योग्य रीतीने / पूर्णपणे",
+      "pos": "adverb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["सम्यक्", "सम्यग्", "सुष्ठु"],
+    "senses": [
+      {
+        "meaning": "कोणतीही त्रुटी न ठेवता योग्य रीतीने घोटणे किंवा शिजवणे",
+        "domain": "व्याकरण / अव्यय",
+        "pos": "adverb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["मर्दयेत्", "पाचयेत्", "शोधयेत्", "सिद्ध"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "मुहुः": {
+    "lemma": "मुहुः",
+    "default": {
+      "meaning": "वारंवार / पुन्हा पुन्हा",
+      "pos": "adverb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["मुहुः", "मुहुर्मुहुः", "वारंवारम्"],
+    "senses": [
+      {
+        "meaning": "एकच प्रक्रिया अनेक वेळा करणे (उदा. पुन्हा पुन्हा बुडवून विझवणे)",
+        "domain": "व्याकरण / अव्यय",
+        "pos": "adverb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["पुनः", "निर्वापण", "भावना", "क्षालयेत्"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "अत्रैव": {
+    "lemma": "उक्त",
+    "default": {
+      "meaning": "सांगितलेले / कथन केलेले",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["उक्तः", "उक्ता", "उक्तम्", "प्रोक्तम्", "यथोक्तम्"],
+    "senses": [
+      {
+        "meaning": "शास्त्रामध्ये किंवा मागील श्लोकात सांगितलेला विधी ('यथोक्तम्' = सांगितल्याप्रमाणे)",
+        "domain": "साहित्य / ग्रंथशैली",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["यथा", "इति", "विधि", "तन्त्र"]
+      }
+    ],
+    "sandhi_exceptions": []
+  }
+}
+{
+  "क्षुधा": {
+    "lemma": "क्षुधा",
+    "default": {
+      "meaning": "भूक (जठराग्नीची प्रवृत्ती)",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["क्षुधा", "क्षुधाम्", "क्षुधया", "क्षुधयाः", "बुभुक्षा"],
+    "senses": [
+      {
+        "meaning": "अन्न खाण्याची नैसर्गिक इच्छा (भूक)",
+        "domain": "आयुर्वेद / शरीरक्रिया",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["अग्नि", "दीपन", "पिपासा", "भोजन"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "पिपासा": {
+    "lemma": "पिपासा",
+    "default": {
+      "meaning": "तहान (पाणी पिण्याची इच्छा)",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["पिपासा", "पिपासाम्", "पिपासया", "तृषा"],
+    "senses": [
+      {
+        "meaning": "शरीरात जलतत्त्व कमी झाल्यावर पाणी पिण्याची होणारी तीव्र इच्छा",
+        "domain": "आयुर्वेद / शरीरक्रिया",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["क्षुधा", "जल", "तृष्णा", "दाह"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "वर्ज्य": {
+    "lemma": "वर्ज्य",
+    "default": {
+      "meaning": "टाळावे / वर्ज्य करावे (निषिद्ध)",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["वर्ज्यः", "वर्ज्या", "वर्ज्यम्", "वर्जयेत्", "विवर्जयेत्"],
+    "senses": [
+      {
+        "meaning": "औषध सेवन करताना जे अन्न किंवा आचरण टाळावे (अपथ्य)",
+        "domain": "आयुर्वेद / चिकित्सा",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["पथ्य", "अपथ्य", "अम्ल", "लवण", "सेव्"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "अति": {
+    "lemma": "अति",
+    "default": {
+      "meaning": "अतिशय / खूप / मर्यादेबाहेर",
+      "pos": "adverb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["अति", "अत्यन्तम्", "अतीव"],
+    "senses": [
+      {
+        "meaning": "कोणत्याही गुणाची किंवा प्रमाणाची अतिवृद्धी दर्शवणारे अव्यय",
+        "domain": "व्याकरण / अव्यय",
+        "pos": "adverb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["उष्ण", "शीत", "दोष", "बल"]
+      }
+    ],
+    "sandhi_exceptions": [
+      {
+        "combined": "अत्यन्तम्",
+        "split": "अति + अन्तम्",
+        "rule": "यण् संधी"
+      }
+    ]
+  },
+  "सदा": {
+    "lemma": "सदा",
+    "default": {
+      "meaning": "नेहमी / सर्वकाळ / नित्य",
+      "pos": "adverb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["सदा", "सर्वदा", "नित्यम्", "सततम्"],
+    "senses": [
+      {
+        "meaning": "नियमितपणे किंवा कायमस्वरूपी ('सदा सुखी' = नेहमी सुखी राहतो)",
+        "domain": "व्याकरण / अव्यय",
+        "pos": "adverb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["सुख", "जीव्", "प्रत्यहम्", "सेव्"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "प्रमाद": {
+    "lemma": "प्रमाद",
+    "default": {
+      "meaning": "चूक / निष्काळजीपणा / भ्रम",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["प्रमादः", "प्रमादम्", "प्रमादेन", "प्रमादात्"],
+    "senses": [
+      {
+        "meaning": "औषध तयार करताना किंवा मात्रा घेताना होणारी अनवधानाने चूक",
+        "domain": "आयुर्वेद / निर्माणविधी",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["विधि", "मात्रा", "विष", "दोष"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "शङ्का": {
+    "lemma": "शङ्का",
+    "default": {
+      "meaning": "शंका / भीती / संशय",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["शङ्का", "शङ्काम्", "निःशङ्कम्", "विशङ्कः"],
+    "senses": [
+      {
+        "meaning": "औषधाच्या परिणामाबद्दल मनात येणारी शंका ('निःशङ्कम्' = निःशंकपणे)",
+        "domain": "साहित्य / फलश्रुति",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["संशय", "न", "पिबेत्", "सेव्"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "सत्वरम्": {
+    "lemma": "सत्वरम्",
+    "default": {
+      "meaning": "त्वरेने / लगेच / तात्काळ",
+      "pos": "adverb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["सत्वरम्", "त्वरितम्", "आशु"],
+    "senses": [
+      {
+        "meaning": "विलंब न लावता लगेचच रोग बरा होतो हे सांगणारे अव्यय",
+        "domain": "आयुर्वेद / फलश्रुति",
+        "pos": "adverb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["अचिरात्", "सद्यः", "हन्", "नश्"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "द्रव": {
+    "lemma": "द्रव",
+    "default": {
+      "meaning": "पातळ पदार्थ / रस / द्रव",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["द्रवः", "द्रवम्", "द्रवेण", "द्रवद्रव्यम्"],
+    "senses": [
+      {
+        "meaning": "पाणी, दूध, मध, तेल, तूप, काढा किंवा अर्क यांसारखे प्रवाही पदार्थ",
+        "domain": "आयुर्वेद / द्रव्यगुण",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["जल", "अर्क", "स्नेह", "गालयेत्"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "स्नेह": {
+    "lemma": "स्नेह",
+    "default": {
+      "meaning": "तूप, तेल, वसा आणि मज्जा (चतुःस्नेह)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["स्नेहः", "स्नेहम्", "स्नेहेन", "चतुःस्नेहः"],
+    "senses": [
+      {
+        "meaning": "शरीराला स्निग्धता देणारे तूप, तेल, वसा व मज्जा हे चार स्नेह पदार्थ",
+        "domain": "आयुर्वेद / द्रव्यगुण",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["घृत", "तैल", "वसा", "स्निग्ध"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "प्रक्षेप": {
+    "lemma": "प्रक्षेप",
+    "default": {
+      "meaning": "वरतून टाकण्याचे सुगंधी किंवा पाचक चूर्ण",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["प्रक्षेपः", "प्रक्षेपम्", "प्रक्षेपेण", "प्रक्षेपद्रव्यम्"],
+    "senses": [
+      {
+        "meaning": "अर्क, काढा किंवा पाक तयार झाल्यावर त्यात वरतून मिसळले जाणारे चूर्ण",
+        "domain": "आयुर्वेद / भैषज्यकल्पना",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["क्षिप्", "चूर्ण", "चातुर्जात", "त्रिकटु", "मधु"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "कषायकल्पना": {
+    "lemma": "कषायकल्पना",
+    "default": {
+      "meaning": "औषध तयार करण्याच्या पाच पद्धती (स्वरस, कल्क, शृत, शीत, फाण्ट)",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["कषायकल्पना", "पञ्चविधकषायकल्पना"],
+    "senses": [
+      {
+        "meaning": "आयुर्वेदातील औषध निर्माण करण्याच्या पाच मूलभूत कल्पना",
+        "domain": "आयुर्वेद / भैषज्यकल्पना",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["स्वरस", "कल्क", "कषाय", "कल्पना"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "धूम": {
+    "lemma": "धूम",
+    "default": {
+      "meaning": "धूर / औषधी धूर (धूमपान)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["धूमः", "धूमम्", "धूमेन", "धूमपानम्"],
+    "senses": [
+      {
+        "meaning": "श्वास, कास व शिरोरोग दूर करण्यासाठी नाकावाटे किंवा तोंडावाटे घेतला जाणारा औषधी धूर",
+        "domain": "आयुर्वेद / चिकित्सा",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["धूप", "कास", "श्वास", "पीनस"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "वाष्प": {
+    "lemma": "वाष्प",
+    "default": {
+      "meaning": "वाफ (अर्कयंत्रातील औषधी बाष्प)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["वाष्पः", "वाष्पम्", "वाष्पेण", "बाष्पः"],
+    "senses": [
+      {
+        "meaning": "यंत्रात उकळणाऱ्या औषधी द्रवातून निघणारी वाफ, जी थंड होऊन अर्क बनते",
+        "domain": "आयुर्वेद / अर्कप्रकाश",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["अर्क", "यन्त्र", "स्रु", "शीत"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "अग्नि": {
+    "lemma": "अग्नि",
+    "default": {
+      "meaning": "विस्तव / अग्नी / जठराग्नी (पचनशक्ती)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["अग्निः", "अग्निम्", "अग्निना", "अग्नौ", "वह्निः", "पावकः"],
+    "senses": [
+      {
+        "meaning": "औषध शिजवण्यासाठी वापरला जाणारा विस्तव किंवा पोटातील पचनशक्ती (जठराग्नी)",
+        "domain": "आयुर्वेद / दोषधातुमल",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["मन्दाग्नि", "तीक्ष्णाग्नि", "पच्", "पुट", "दीपन"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "मृदु": {
+    "lemma": "मृदु",
+    "default": {
+      "meaning": "मऊ / कोमल / सौम्य",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["मृदुः", "मृद्वी", "मृदु", "कोमलम्"],
+    "senses": [
+      {
+        "meaning": "कोमल वनस्पती किंवा सौम्य विरेचन करणारे औषध (मृदुविरेचन)",
+        "domain": "आयुर्वेद / द्रव्यगुण",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["कठिन", "अग्नि", "आरग्वध", "द्रव्य"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "कठिन": {
+    "lemma": "कठिन",
+    "default": {
+      "meaning": "कठीण / टणक / कडक",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["कठिनः", "कठिना", "कठिनम्", "दृढम्"],
+    "senses": [
+      {
+        "meaning": "लाकूड, कठीण मुळे किंवा खनिजे (कठीण द्रव्य वर्ग)",
+        "domain": "आयुर्वेद / द्रव्यगुण",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["मृदु", "काष्ठ", "मूल", "कुट्ट्"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "समस्त": {
+    "lemma": "समस्त",
+    "default": {
+      "meaning": "सर्व / संपूर्ण / एकत्रित",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["समस्तः", "समस्ता", "समस्तम्", "निखिलम्", "अखिलम्"],
+    "senses": [
+      {
+        "meaning": "सर्व प्रकारचे दोष किंवा एकत्रित केलेली सर्व औषधे",
+        "domain": "व्याकरण / विशेषण",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["सर्व", "रोग", "दोष", "द्रव्य"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "कदाचित्": {
+    "lemma": "कदाचित्",
+    "default": {
+      "meaning": "कधीही / केव्हाही",
+      "pos": "adverb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["कदाचित्", "न कदाचित्"],
+    "senses": [
+      {
+        "meaning": "कोणत्याही काळी ('न कदाचित्' = कधीही नाही)",
+        "domain": "व्याकरण / अव्यय",
+        "pos": "adverb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["न", "रोग", "भवति", "पश्यति"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "पश्य": {
+    "lemma": "पश्य",
+    "default": {
+      "meaning": "पहा / लक्षात घे",
+      "pos": "verb",
+      "marathi_gender": "none"
+    },
+    "inflections": ["पश्य", "पश्यत", "अवलोकय"],
+    "senses": [
+      {
+        "meaning": "लक्ष देऊन पहावे (आज्ञार्थ मध्यम पुरुष एकवचन)",
+        "domain": "व्याकरण / धातू",
+        "pos": "verb",
+        "marathi_gender": "none",
+        "priority": 1,
+        "triggers": ["प्रिये", "प्रभो", "कौतुक"]
+      }
+    ],
+    "sandhi_exceptions": []
+  }
+}
