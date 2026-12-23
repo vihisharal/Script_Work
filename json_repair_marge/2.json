@@ -1,0 +1,1600 @@
+{
+  "अगुरु": {
+    "lemma": "अगुरु",
+    "default": {
+      "meaning": "अगर (सुगंधी लाकूड)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["अगुरुः", "अगुरुम्", "अगुरुणा", "अगुरोः", "कृष्णागुरु"],
+    "senses": [
+      {
+        "meaning": "वासना व धूप देण्यासाठी वापरले जाणारे अत्यंत सुगंधी काष्ठ (अगर व काळा अगर)",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["महिषाक्षादि", "धूपगण", "वासना", "सुगन्ध"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "अरिष्ट": {
+    "lemma": "अरिष्ट",
+    "default": {
+      "meaning": "औषधी काढ्यापासून सिद्ध केलेले मद्य / रिठा",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["अरिष्टम्", "अरिष्टेन", "अरिष्टस्य", "अरिष्टे"],
+    "senses": [
+      {
+        "meaning": "शिजवलेल्या औषधींच्या काढ्यापासून (क्वाथ) आंबवून व यंत्राने काढलेला लघुपाकी अर्क",
+        "domain": "आयुर्वेद / भैषज्यकल्पना",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["पक्वौषधाम्बु", "मद्य", "लघुपाक", "सन्धान"]
+      },
+      {
+        "meaning": "रिठा वृक्ष (फेनिल)",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 2,
+        "triggers": ["वृक्षगण", "विष", "ग्रह"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "अष्टगन्ध": {
+    "lemma": "अष्टगन्ध",
+    "default": {
+      "meaning": "आठ सुगंधी द्रव्यांचा समूह",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["अष्टगन्धः", "अष्टगन्धम्", "अष्टगन्धेन", "गन्धाष्टकम्"],
+    "senses": [
+      {
+        "meaning": "जायपत्री, लवंग, दालचिनी, वेलदोडा, नागकेशर, काळी मिरी, कस्तुरी आणि कापूर यांचे मिश्रण (मांस व मद्याची दुर्गंधी घालवण्यासाठी)",
+        "domain": "आयुर्वेद / अर्कप्रकाश",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["मांसार्क", "मद्य", "दुर्गन्ध", "जातीपत्र", "मृगनाभि"]
+      }
+    ],
+    "sandhi_exceptions": [
+      {
+        "combined": "गन्धाष्टक",
+        "split": "गन्ध + अष्टक",
+        "rule": "सवर्णदीर्घ संधी"
+      }
+    ]
+  },
+  "आच्छादन": {
+    "lemma": "आच्छादन",
+    "default": {
+      "meaning": "झाकण / फुलांचा थर देणे",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["आच्छादनम्", "आच्छादनेन", "आच्छादनस्य", "आच्छाद्य"],
+    "senses": [
+      {
+        "meaning": "द्रवपदार्थांचा अर्क काढताना उतू जाण्यापासून रोखण्यासाठी त्यावर कमळ, जाई-चमेली इ. सुगंधी फुलांचे थर देणे (पिधान)",
+        "domain": "आयुर्वेद / अर्कप्रकाश",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["पिधान", "द्रवद्रव्य", "शतपत्र", "मालती", "स्तम्भक"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "आतप": {
+    "lemma": "आतप",
+    "default": {
+      "meaning": "ऊन / सूर्यप्रकाश",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["आतपः", "आतपम्", "आतपेन", "आतपस्य", "प्रकटातपे"],
+    "senses": [
+      {
+        "meaning": "अर्क काढण्यापूर्वी भिजवलेल्या औषधींना दिला जाणारा सूर्यप्रकाशाचा संस्कार",
+        "domain": "आयुर्वेद / अर्कप्रकाश",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["घर्म", "सूर्यकर", "अष्टप्रहर", "वासन"]
+      }
+    ],
+    "sandhi_exceptions": [
+      {
+        "combined": "प्रकटातप",
+        "split": "प्रकट + आतप",
+        "rule": "सवर्णदीर्घ संधी"
+      }
+    ]
+  },
+  "आम्र": {
+    "lemma": "आम्र",
+    "default": {
+      "meaning": "आंबा / आंब्याचे फळ",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["आम्रः", "आम्रम्", "आम्रेण", "आम्रस्य", "आम्राणाम्"],
+    "senses": [
+      {
+        "meaning": "रसयुक्त पिकलेली फळे व ओल्या लाकडांचा अर्क काढण्यासाठी वापरला जाणारा वृक्ष",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["सरसफल", "काष्ठार्क", "अम्लवर्ग", "आम्रास्थि"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "आरनाल": {
+    "lemma": "आरनाल",
+    "default": {
+      "meaning": "कांजी (कच्च्या गव्हाचे आंबट मद्य)",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["आरनालम्", "आरनालेन", "आरनालस्य"],
+    "senses": [
+      {
+        "meaning": "कोंडा काढलेल्या कच्च्या गव्हापासून आंबवून व यंत्राने काढलेला आंबट अर्क",
+        "domain": "आयुर्वेद / सन्धानकल्पना",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["गोधूम", "धान्याम्ल", "सौवीर", "तुषोदक", "क्षालन"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "इक्षु": {
+    "lemma": "इक्षु",
+    "default": {
+      "meaning": "ऊस",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["इक्षुः", "इक्षुम्", "इक्षुणा", "इक्षोः", "इक्षवः"],
+    "senses": [
+      {
+        "meaning": "पौण्ड्रकादी बारा जातींचा ऊस, ज्याच्या रसापासून सीधु व शीतरस मद्य आणि गूळ-साखर बनतात",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["सीधु", "शीतरस", "पौण्ड्रक", "सिता", "गुड"]
+      }
+    ],
+    "sandhi_exceptions": [
+      {
+        "combined": "काण्डेक्षु",
+        "split": "काण्ड + इक्षु",
+        "rule": "गुण संधी"
+      }
+    ]
+  },
+  "उदुम्बर": {
+    "lemma": "उदुम्बर",
+    "default": {
+      "meaning": "उंबराचे झाड",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["उदुम्बरः", "उदुम्बरम्", "उदुम्बरेण", "उदुम्बरस्य"],
+    "senses": [
+      {
+        "meaning": "क्षीरिवृक्ष वर्गातील वृक्ष, ज्याच्या ओल्या लाकडाचा व फळांचा अर्क काढला जातो",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["काष्ठार्क", "क्षीरिवृक्ष", "वट", "अश्वत्थ"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "उशीर": {
+    "lemma": "उशीर",
+    "default": {
+      "meaning": "वाळा (सुगंधी मुळे)",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["उशीरम्", "उशीरेण", "उशीरस्य", "उशीरे"],
+    "senses": [
+      {
+        "meaning": "चंदनादी वासना गणातील व दशांग धूपातील शीतल सुगंधी द्रव्य (खस)",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["चन्दन", "दशाङ्गधूप", "दाहहर", "वीरण"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "एला": {
+    "lemma": "एला",
+    "default": {
+      "meaning": "वेलदोडा (लहान व मोठा)",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["एला", "एलाम्", "एलया", "एलायाः", "सूक्ष्मैला"],
+    "senses": [
+      {
+        "meaning": "अष्टगंध, त्रिसुगंध आणि चातुर्जात यांतील मुख्य सुगंधी मसाल्याचे फळ",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["अष्टगन्ध", "त्रिसुगन्ध", "चातुर्जात", "त्वक्", "पत्र"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "कट्फल": {
+    "lemma": "कट्फल",
+    "default": {
+      "meaning": "कायफळ",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["कट्फलम्", "कट्फलेन", "कट्फलस्य", "कटुफलादीनि"],
+    "senses": [
+      {
+        "meaning": "कफ, श्वास आणि प्रमेह नाशक औषधी फळ (ज्याचे दोष पाण्यात धुऊन अर्क काढतात)",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["भार्ङ्गी", "श्वास", "कास", "पीनस"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "कर्पूर": {
+    "lemma": "कर्पूर",
+    "default": {
+      "meaning": "कापूर",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["कर्पूरः", "कर्पूरम्", "कर्पूरेण", "कर्पूरस्य"],
+    "senses": [
+      {
+        "meaning": "दशांग धूप, अष्टगंध आणि चंदनादी वासना गणातील सुगंधी व शीतल द्रव्य",
+        "domain": "आयुर्वेद / द्रव्यगुण",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["दशाङ्गधूप", "अष्टगन्ध", "मृगनाभि", "चन्दन"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "कीट": {
+    "lemma": "कीट",
+    "default": {
+      "meaning": "कीड / किडा",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["कीटः", "कीटम्", "कीटेन", "कीटैः", "आकीटम्"],
+    "senses": [
+      {
+        "meaning": "जुन्या औषधींना लागणारी कीड (अशी कीड लागलेले द्रव्य अर्कासाठी निषिद्ध असते)",
+        "domain": "आयुर्वेद / अर्कप्रकाश",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["घुण", "अर्कयोग्यद्रव्य", "वर्षाधिक"]
+      },
+      {
+        "meaning": "धान्य आंबवून मद्य तयार करताना किण्वन प्रक्रियेत निर्माण होणारे सूक्ष्म जीव",
+        "domain": "आयुर्वेद / सन्धानकल्पना",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 2,
+        "triggers": ["क्षुद्रवारुणी", "मद्य", "शालिमद्य", "जीवोत्पत्ति"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "कुम्भ": {
+    "lemma": "कुम्भ",
+    "default": {
+      "meaning": "मातीचा घडा / मडके",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["कुम्भः", "कुम्भम्", "कुम्भेन", "कुम्भस्य", "कुम्भैः"],
+    "senses": [
+      {
+        "meaning": "अर्क प्रक्रिया आणि वाफेने शेक देण्यासाठी वापरले जाणारे मातीचे भांडे (कलश / हण्डिका)",
+        "domain": "आयुर्वेद / अर्कप्रकाश",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["कलश", "हण्डिका", "पिठरी", "यन्त्र"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "कूपी": {
+    "lemma": "कूपी",
+    "default": {
+      "meaning": "काचेची बाटली / कुपी",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["कूपी", "कूपीम्", "कूप्या", "कूपिका"],
+    "senses": [
+      {
+        "meaning": "शंखद्राव व क्षारार्क काढण्यासाठी कपडमाती करून शेगडीवर ठेवली जाणारी काचेची बाटली",
+        "domain": "आयुर्वेद / रसशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["शङ्खद्राव", "काचकूपी", "मृत्कर्पट", "दीर्घकण्ठा"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "केतकी": {
+    "lemma": "केतकी",
+    "default": {
+      "meaning": "केवडा",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["केतकी", "केतकीम्", "केतक्या", "केतकिजैः"],
+    "senses": [
+      {
+        "meaning": "द्रवद्रव्ये व पुष्पार्क काढताना आच्छादनासाठी (पिधान) वापरली जाणारी सुगंधी पाने व फुले",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["आच्छादन", "पिधान", "पुष्पार्क", "शतपत्र"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "कोद्रव": {
+    "lemma": "कोद्रव",
+    "default": {
+      "meaning": "कोदो (एक तृणधान्य)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["कोद्रवः", "कोद्रवम्", "कोद्रवेण", "कोद्रवादि"],
+    "senses": [
+      {
+        "meaning": "धान्याम्ल व क्षुद्रवारुणी मद्य तयार करण्यासाठी वापरले जाणारे सालीचे तृणधान्य (ज्याचे अतिसेवन मादक असते)",
+        "domain": "आयुर्वेद / धान्यवर्ग",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["धान्याम्ल", "क्षुद्रवारुणी", "मदात्यय", "क्षुद्रधान्य"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "क्षीर": {
+    "lemma": "क्षीर",
+    "default": {
+      "meaning": "दूध / वनस्पतीचा चीक",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["क्षीरम्", "क्षीरेण", "क्षीरस्य", "क्षीरे", "दुग्धम्"],
+    "senses": [
+      {
+        "meaning": "गाय, शेळी, म्हैस इत्यादी प्राण्यांचे दूध (द्रवद्रव्यार्क व अनुपानासाठी उपयुक्त)",
+        "domain": "आयुर्वेद / दुग्धवर्ग",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["दुग्ध", "पयः", "नवनीत", "दधि", "घृत"]
+      },
+      {
+        "meaning": "रुई, निवडुंग, वड इत्यादी वनस्पतींमधून निघणारा पांढरा चीक",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 2,
+        "triggers": ["सदुग्ध", "अर्क", "सेहुण्ड", "क्षीरिवृक्ष"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "क्षौद्र": {
+    "lemma": "क्षौद्र",
+    "default": {
+      "meaning": "मध (मधु)",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["क्षौद्रम्", "क्षौद्रेण", "क्षौद्रस्य", "मधु", "माक्षिकम्"],
+    "senses": [
+      {
+        "meaning": "आठ प्रकारच्या मधांपैकी एक श्रेष्ठ मध आणि अर्काचे मुख्य अनुपान व आच्छादन द्रव्य",
+        "domain": "आयुर्वेद / मधुवर्ग",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["मधु", "माक्षिक", "पिधान", "कफघ्न", "योगवाही"]
+      }
+    ],
+    "sandhi_exceptions": []
+  }
+}
+
+{
+  "खर्जूर": {
+    "lemma": "खर्जूर",
+    "default": {
+      "meaning": "खजूर / शिंदी",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["खर्जूरः", "खर्जूरम्", "खर्जूरेण", "खर्जूरस्य", "खर्जूरिका"],
+    "senses": [
+      {
+        "meaning": "वारुणी मद्य तयार करण्यासाठी आणि मदात्यय (नशा) उतरवण्यासाठी वापरले जाणारे गोड फळ",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["ताल", "वारुणी", "मदात्यय", "द्राक्षा"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "गन्धमार्जार": {
+    "lemma": "गन्धमार्जार",
+    "default": {
+      "meaning": "जवादी मांजर (कस्तुरी मांजर)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["गन्धमार्जारः", "गन्धमार्जारवीर्यम्", "गन्धमार्जारचौर्यम्"],
+    "senses": [
+      {
+        "meaning": "ज्या प्राण्यापासून 'जवादी' नावाचे अत्यंत सुगंधी द्रव्य मिळते, जे सुगंधगणात वापरले जाते",
+        "domain": "आयुर्वेद / सुगन्धवर्ग",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["कस्तूरी", "मृगनाभि", "सुगन्धगण", "वासना"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "गोधूम": {
+    "lemma": "गोधूम",
+    "default": {
+      "meaning": "गहू",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["गोधूमः", "गोधूमम्", "गोधूमेन", "गोधूमैः"],
+    "senses": [
+      {
+        "meaning": "आरनाल व सौवीर मद्य तयार करण्यासाठी आणि वाजीकरण खीर बनवण्यासाठी वापरले जाणारे धान्य",
+        "domain": "आयुर्वेद / धान्यवर्ग",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["आरनाल", "सौवीर", "यव", "पायस", "शिम्बीधान्य"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "ग्लानि": {
+    "lemma": "ग्लानि",
+    "default": {
+      "meaning": "मळमळ / थकवा / निरुत्साह",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["ग्लानिः", "ग्लानिम्", "ग्लान्या", "ग्लानेः"],
+    "senses": [
+      {
+        "meaning": "दुर्गंधयुक्त अर्क प्यायल्यामुळे किंवा उन्हामुळे येणारी अस्वस्थता व मळमळ",
+        "domain": "आयुर्वेद / रोगलक्षण",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["दुर्गन्ध", "वान्ति", "आलस्य", "तृष्णा"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "घर्म": {
+    "lemma": "घर्म",
+    "default": {
+      "meaning": "ऊन / उष्णता",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["घर्मः", "घर्मम्", "घर्मेण", "घर्मे"],
+    "senses": [
+      {
+        "meaning": "अर्क काढण्यापूर्वी भिजवलेल्या वनस्पतींना उन्हात ठेवण्याची प्रक्रिया (आतप)",
+        "domain": "आयुर्वेद / अर्कप्रकाश",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["आतप", "कलश", "यामार्ध", "काष्ठार्क"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "घृत": {
+    "lemma": "घृत",
+    "default": {
+      "meaning": "तूप (आंज्य)",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["घृतम्", "घृतेन", "घृतस्य", "घृते", "आज्यम्"],
+    "senses": [
+      {
+        "meaning": "गाईचे किंवा म्हशीचे तूप, जे अर्क व धूप प्रयोगांत आणि ज्वरावर घृतार्क म्हणून वापरतात",
+        "domain": "आयुर्वेद / स्नेहवर्ग",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["सर्पिः", "आज्य", "घृतार्क", "मधु", "दशाङ्गधूप"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "चम्बेली": {
+    "lemma": "चम्बेली",
+    "default": {
+      "meaning": "चमेली (सुगंधी फूल)",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["चम्बेली", "चम्बेलीम्", "चम्बेल्या", "चम्बेल्यादि"],
+    "senses": [
+      {
+        "meaning": "स्निग्ध पदार्थांचा व लसणाचा अर्क काढताना आच्छादनासाठी (पिधान) वापरली जाणारी सुगंधी फुले",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["मालती", "जाती", "पिधान", "पुष्पार्क", "रसोन"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "जटामांसी": {
+    "lemma": "जटामांसी",
+    "default": {
+      "meaning": "जटामांसी (सुगंधी मुळे)",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["जटामांसी", "जटामांसीम्", "जटामांस्या", "मांसी"],
+    "senses": [
+      {
+        "meaning": "कफरोग शमनासाठी व दशांग धूपात वापरली जाणारी अत्यंत सुगंधी हिमालयीन वनस्पती",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["जटामांस्यादि", "कफरोग", "दशाङ्गधूप", "वासना"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "जातीपत्र": {
+    "lemma": "जातीपत्र",
+    "default": {
+      "meaning": "जायपत्री",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["जातीपत्रम्", "जातीपत्रेण", "जातीपत्री"],
+    "senses": [
+      {
+        "meaning": "अष्टगंध व उन्मत्तपंचकातील सुगंधी मसाल्याचे द्रव्य (जायफळावरील जाळीदार आवरण)",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["अष्टगन्ध", "जातीफल", "लवङ्ग", "सुगन्धगण"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "जीरक": {
+    "lemma": "जीरक",
+    "default": {
+      "meaning": "जिरे",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["जीरकः", "जीरकम्", "जीरकेण", "जीरकस्य", "अजाजी"],
+    "senses": [
+      {
+        "meaning": "पाचक, संग्राही व अर्काची दुर्गंधी घालवण्यासाठी धूपात वापरले जाणारे सुगंधी बी",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["कृष्णजीर", "अजाजी", "हिङ्गु", "मेथिका", "दुर्गन्धनाशन"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "तक्र": {
+    "lemma": "तक्र",
+    "default": {
+      "meaning": "ताक / मठ्ठा",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["तक्रम्", "तक्रेण", "तक्रस्य", "तक्रे"],
+    "senses": [
+      {
+        "meaning": "कांदा व लसणाची उग्र दुर्गंधी घालवण्यासाठी भिजवण्यास वापरला जाणारा दह्यापासून बनवलेला पातळ द्रव",
+        "domain": "आयुर्वेद / दुग्धवर्ग",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["दधि", "पलाण्डु", "लशुन", "निर्वापण", "ग्रहणी"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "तुषोदक": {
+    "lemma": "तुषोदक",
+    "default": {
+      "meaning": "सालीसहित जवांचे आंबट मद्य",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["तुषोदकम्", "तुषोदकेन", "तुषोदकस्य"],
+    "senses": [
+      {
+        "meaning": "टरफलांसहित कच्चे जव भरडून आंबवून व यंत्राने काढलेला अर्क (सौवीर मद्याचा भेद)",
+        "domain": "आयुर्वेद / सन्धानकल्पना",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["यव", "सौवीर", "आरनाल", "धान्याम्ल", "मद्य"]
+      }
+    ],
+    "sandhi_exceptions": [
+      {
+        "combined": "तुषोदक",
+        "split": "तुष + उदक",
+        "rule": "गुण संधी"
+      }
+    ]
+  },
+  "त्वक्": {
+    "lemma": "त्वक्",
+    "default": {
+      "meaning": "दालचिनी / त्वचा / साल",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["त्वक्", "त्वचम्", "त्वचा", "त्वचः", "दारुचीनी"],
+    "senses": [
+      {
+        "meaning": "अष्टगंध, त्रिसुगंध आणि चातुर्जात यांतील सुगंधी दालचिनी",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["एला", "पत्र", "दारुचीनी", "अष्टगन्ध", "त्रिसुगन्ध"]
+      },
+      {
+        "meaning": "शरीराची त्वचा किंवा वृक्षाची साल",
+        "domain": "शरीररचना / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 2,
+        "triggers": ["त्वच्यगण", "वल्कल", "कुष्ठ"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "दधि": {
+    "lemma": "दधि",
+    "default": {
+      "meaning": "दही",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["दधि", "दध्ना", "दध्नः", "दध्नि", "दधीनि"],
+    "senses": [
+      {
+        "meaning": "दुधापासून विरजण लावून तयार केलेले दही (ज्याचा अर्क काढताना लोणी स्तंभक म्हणून वापरतात)",
+        "domain": "आयुर्वेद / दुग्धवर्ग",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["दुग्ध", "तक्र", "नवनीत", "स्तम्भक", "शीतला"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "दुर्गन्ध": {
+    "lemma": "दुर्गन्ध",
+    "default": {
+      "meaning": "दुर्गंधी / उग्र वास",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["दुर्गन्धः", "दुर्गन्धम्", "दुर्गन्धेन", "दौर्गन्ध्यम्"],
+    "senses": [
+      {
+        "meaning": "मांस, लसूण किंवा मद्याच्या अर्काला येणारा अशुद्ध वास (जो धूप व वासनेने दूर केला जातो)",
+        "domain": "आयुर्वेद / अर्कप्रकाश",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["वासना", "धूप", "मांसार्क", "पलाण्डु", "मद्य"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "द्रवद्रव्य": {
+    "lemma": "द्रवद्रव्य",
+    "default": {
+      "meaning": "पातळ प्रवाही पदार्थ",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["द्रवद्रव्यम्", "द्रवद्रव्येण", "द्रवद्रव्याणाम्"],
+    "senses": [
+      {
+        "meaning": "पंचविध द्रव्यांपैकी पाचवा वर्ग (दूध, दही, ताक, मध, तेल, तूप, गोमूत्र इ. प्रवाही पदार्थ)",
+        "domain": "आयुर्वेद / अर्कप्रकाश",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["पञ्चविधद्रव्य", "पिधान", "स्तम्भक", "आच्छादन"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "धान्याम्ल": {
+    "lemma": "धान्याम्ल",
+    "default": {
+      "meaning": "धान्यापासून बनवलेले आंबट मद्य (कांजी)",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["धान्याम्लम्", "धान्याम्लेन", "धान्याम्लस्य"],
+    "senses": [
+      {
+        "meaning": "तांदळाचे पीठ आणि कोदो इत्यादी धान्ये पाण्यात आंबवून काढलेला आंबट अर्क",
+        "domain": "आयुर्वेद / सन्धानकल्पना",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["आरनाल", "शालिपिष्ट", "कोद्रव", "सौवीर", "तुषोदक"]
+      }
+    ],
+    "sandhi_exceptions": [
+      {
+        "combined": "धान्याम्ल",
+        "split": "धान्य + अम्ल",
+        "rule": "सवर्णदीर्घ संधी"
+      }
+    ]
+  },
+  "धत्तूर": {
+    "lemma": "धत्तूर",
+    "default": {
+      "meaning": "धोतरा (मादक वनस्पती)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["धत्तूरः", "धत्तूरम्", "धत्तूरेण", "धत्तूरस्य", "धूर्तः"],
+    "senses": [
+      {
+        "meaning": "उपविष वर्गातील मादक वनस्पती, जिच्या बिया पाण्यात धुऊन शुद्ध अर्क काढला जातो",
+        "domain": "आयुर्वेद / उपविषवर्ग",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["उन्मत्त", "मादकबीज", "भङ्गा", "लिक्षायूका", "कनक"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "नवनीत": {
+    "lemma": "नवनीत",
+    "default": {
+      "meaning": "लोणी",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["नवनीतम्", "नवनीतेन", "नवनीतस्य"],
+    "senses": [
+      {
+        "meaning": "दह्याचा अर्क काढताना त्याला उतू जाण्यापासून रोखण्यासाठी वापरले जाणारे स्तंभक द्रव्य",
+        "domain": "आयुर्वेद / दुग्धवर्ग",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["दधि", "स्तम्भकद्रव्य", "घृत", "दुग्ध"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "नागकेशर": {
+    "lemma": "नागकेशर",
+    "default": {
+      "meaning": "नागकेशर (सुगंधी फुलांचे केशर)",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["नागकेशरम्", "नागकेशरेण", "नागकेशरस्य"],
+    "senses": [
+      {
+        "meaning": "अष्टगंध व चातुर्जात गणातील सुगंधी व रक्तस्तंभक औषधी द्रव्य",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["अष्टगन्ध", "चातुर्जात", "त्वक्", "एला", "रक्तपित्त"]
+      }
+    ],
+    "sandhi_exceptions": []
+  }
+}
+
+
+{
+  "निर्गुण्डी": {
+    "lemma": "निर्गुण्डी",
+    "default": {
+      "meaning": "निर्गुंडी (एक वातहारक वनस्पती)",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["निर्गुण्डी", "निर्गुण्डीम्", "निर्गुण्ड्या", "निर्गुण्ड्याः", "शेफाली"],
+    "senses": [
+      {
+        "meaning": "आर्द्र सरस वर्गातील वातहारक, वेदनाशामक व जंतुघ्न औषधी झुडूप (सिंदुवार व काळी निर्गुंडी)",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["सिन्दुवार", "शेफाली", "वातहारकगण", "शूल", "शोथ"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "पलाण्डु": {
+    "lemma": "पलाण्डु",
+    "default": {
+      "meaning": "कांदा",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["पलाण्डुः", "पलाण्डुम्", "पलाण्डुना", "पलाण्डोः"],
+    "senses": [
+      {
+        "meaning": "ताकात भिजवून व फुलांची वासना देऊन ज्याची दुर्गंधी नष्ट करून अर्क काढला जातो असा कंद",
+        "domain": "आयुर्वेद / कन्दवर्ग",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["लशुन", "निर्गन्धीकरण", "तक्र", "कन्दगण"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "पारिजात": {
+    "lemma": "पारिजात",
+    "default": {
+      "meaning": "प्राजक्त (पारिजातक वृक्ष)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["पारिजातः", "पारिजातम्", "पारिजातेन", "पारिजातस्य", "पारिजातकः"],
+    "senses": [
+      {
+        "meaning": "द्रवपदार्थांचा अर्क काढताना आच्छादनासाठी (पिधान) वापरली जाणारी सुगंधी फुले",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["पिधान", "आच्छादन", "शतपत्र", "जाती", "केतकी"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "पिधान": {
+    "lemma": "पिधान",
+    "default": {
+      "meaning": "झाकण / आच्छादन",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["पिधानम्", "पिधानेन", "पिधानस्य", "पिधानकम्"],
+    "senses": [
+      {
+        "meaning": "अर्कयंत्रातील नळीचे मुख बंद करणे किंवा द्रवद्रव्यांचा अर्क काढताना त्यावर कमळ, जाई, चमेली इ. सुगंधी फुलांचा थर देणे",
+        "domain": "आयुर्वेद / अर्कप्रकाश",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["आच्छादन", "द्रवद्रव्य", "शतपत्र", "चम्बेली", "केतकी"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "पिण्याक": {
+    "lemma": "पिण्याक",
+    "default": {
+      "meaning": "पेंड / खळ",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["पिण्याकः", "पिण्याकम्", "पिण्याकेन", "पिण्याकस्य"],
+    "senses": [
+      {
+        "meaning": "तीळ इत्यादी तेलबियांचे तेल काढल्यानंतर उरणारा चोथा (तेलाचा अर्क काढताना स्तंभक म्हणून वापरतात)",
+        "domain": "आयुर्वेद / अर्कप्रकाश",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["तैल", "स्तम्भकद्रव्य", "घृत", "तिल"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "पिप्पली": {
+    "lemma": "पिप्पली",
+    "default": {
+      "meaning": "पिंपळी",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["पिप्पली", "पिप्पलीम्", "पिप्पल्या", "पिप्पल्याः", "कणा"],
+    "senses": [
+      {
+        "meaning": "त्रिकटु व पंचकोल गणातील मुख्य श्वास-कास व ज्वरनाशक औषधी फळ",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["त्रिकटु", "शुण्ठी", "मरिच", "कणा", "श्वास", "कास"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "पुनर्नवा": {
+    "lemma": "पुनर्नवा",
+    "default": {
+      "meaning": "घेटुळी / पुनर्नवा वनस्पती",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["पुनर्नवा", "पुनर्नवाम्", "पुनर्नवया", "पुनर्नवायाः", "वर्षाभू"],
+    "senses": [
+      {
+        "meaning": "पांढरी व लाल पुनर्नवा वनस्पती (जी वारुणी मद्य बनवण्यासाठी व नेत्र-शोथ रोगांत वापरली जाते)",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["वारुणी", "शोथ", "नेत्ररोग", "प्रसरगण", "श्वेतपुनर्नवा"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "भङ्गा": {
+    "lemma": "भङ्गा",
+    "default": {
+      "meaning": "भांग (विजया)",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["भङ्गा", "भङ्गाम्", "भङ्गया", "भङ्गायाः", "विजया"],
+    "senses": [
+      {
+        "meaning": "उन्मत्तपंचकातील मादक वनस्पती, जिचा अर्क ओव्यासोबत काढल्यास मादकता वाढते",
+        "domain": "आयुर्वेद / उपविषवर्ग",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["विजया", "यवानी", "मद", "मादकद्रव्य", "उन्मत्तपञ्चक"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "मद्य": {
+    "lemma": "मद्य",
+    "default": {
+      "meaning": "मद्य / सुरा / आंबवलेला अर्क",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["मद्यम्", "मद्येन", "मद्यस्य", "मद्ये", "सुरा"],
+    "senses": [
+      {
+        "meaning": "धान्य, फळे किंवा औषधी आंबवून (किण्वन) यंत्राद्वारे काढलेला अर्क (तुषोदक, सौवीर, अरिष्ट, वारुणी, सीधु इ.)",
+        "domain": "आयुर्वेद / मद्यवर्ग",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["सुरा", "वारुणी", "अरिष्ट", "सीधु", "सात्त्विक", "राजस", "तामस"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "मरिच": {
+    "lemma": "मरिच",
+    "default": {
+      "meaning": "काळी मिरी",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["मरिचम्", "मरिचेन", "मरिचस्य", "मरिचानि", "ऊषणम्"],
+    "senses": [
+      {
+        "meaning": "त्रिकटु व अष्टगंध गणातील उष्ण, श्वास-कृमीनाशक व ज्वरस्तंभक मसाल्याचे फळ",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["त्रिकटु", "शुण्ठी", "पिप्पली", "अष्टगन्ध", "श्वास", "कृमि"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "मांस": {
+    "lemma": "मांस",
+    "default": {
+      "meaning": "मांस / पिशित",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["मांसम्", "मांसेन", "मांसस्य", "मांसे", "पललम्"],
+    "senses": [
+      {
+        "meaning": "मृदुल, कठिन आणि घन असे तीन प्रकारचे प्राण्यांचे मांस, ज्याचा सुधातुल्य अर्क (मांसार्क) काढला जातो",
+        "domain": "आयुर्वेद / मांसवर्ग",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["मांसार्क", "मृदुल", "कठिन", "घन", "अष्टगन्ध", "जाङ्गल"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "मृगनाभि": {
+    "lemma": "मृगनाभि",
+    "default": {
+      "meaning": "कस्तुरी",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["मृगनाभिः", "मृगनाभिम्", "मृगनाभिना", "कस्तूरी"],
+    "senses": [
+      {
+        "meaning": "कस्तुरी मृगाच्या नाभीतून मिळणारे अत्यंत सुगंधी द्रव्य (दशांग धूप व अष्टगंधातील घटक)",
+        "domain": "आयुर्वेद / सुगन्धवर्ग",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["कस्तूरी", "दशाङ्गधूप", "अष्टगन्ध", "कर्पूर", "सुगन्धगण"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "यव": {
+    "lemma": "यव",
+    "default": {
+      "meaning": "जव (एक धान्य)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["यवः", "यवम्", "यवेन", "यवस्य", "यवैः"],
+    "senses": [
+      {
+        "meaning": "तुषोदक आणि सौवीर मद्य तयार करण्यासाठी वापरले जाणारे तृणधान्य",
+        "domain": "आयुर्वेद / धान्यवर्ग",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["तुषोदक", "सौवीर", "गोधूम", "यवक्षार", "शिम्बीधान्य"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "यवानी": {
+    "lemma": "यवानी",
+    "default": {
+      "meaning": "ओवा",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["यवानी", "यवानीम्", "यवान्या", "यवान्याः", "यवानिका"],
+    "senses": [
+      {
+        "meaning": "कठिन द्रव्य वर्गातील दीपन-पाचन व शूलनाशक औषधी बी",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["कठिनद्रव्य", "दीपन", "पाचन", "चतुर्बीज", "भङ्गा"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "लवङ्ग": {
+    "lemma": "लवङ्ग",
+    "default": {
+      "meaning": "लवंग",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["लवङ्गम्", "लवङ्गेन", "लवङ्गस्य", "लवङ्गैः"],
+    "senses": [
+      {
+        "meaning": "अष्टगंध, महिषाक्षादि व जटामांस्यादि वासना गणातील सुगंधी व पाचक औषधी कळी",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["अष्टगन्ध", "ताम्बूल", "जातीपत्र", "वासना", "सुगन्धगण"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "लशुन": {
+    "lemma": "लशुन",
+    "default": {
+      "meaning": "लसूण (रसोन)",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["लशुनम्", "लशुनेन", "लशुनस्य", "रसोनम्"],
+    "senses": [
+      {
+        "meaning": "ताक व निवडुंगाच्या रसात संस्कार करून दुर्गंधी नष्ट केल्यानंतर अर्क काढला जाणारा वातहारक कंद",
+        "domain": "आयुर्वेद / कन्दवर्ग",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["रसोन", "पलाण्डु", "निर्गन्धीकरण", "तक्र", "कन्दगण"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "वारुणी": {
+    "lemma": "वारुणी",
+    "default": {
+      "meaning": "वारुणी मद्य (ताडी-माडी / पुनर्नवा मद्य)",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["वारुणी", "वारुणीम्", "वारुण्या", "वारुण्याः"],
+    "senses": [
+      {
+        "meaning": "पुनर्नवा व हिरडा किंवा ताड-खजुराच्या रसापासून तयार केलेले लघुपाकी मद्य (राजवारुणी व क्षुद्रवारुणी)",
+        "domain": "आयुर्वेद / मद्यवर्ग",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["सुरा", "पुनर्नवा", "ताल", "खर्जूर", "राजवारुणी", "क्षुद्रवारुणी"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "वासना": {
+    "lemma": "वासना",
+    "default": {
+      "meaning": "सुगंधित करणे / संस्कार देणे",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["वासना", "वासनाम्", "वासनया", "वासितम्"],
+    "senses": [
+      {
+        "meaning": "अर्काची दुर्गंधी घालवून त्याला गंधक, चंदन, जटामांसी किंवा सुगंधी फुलांचा सुवास देण्याची प्रक्रिया",
+        "domain": "आयुर्वेद / अर्कप्रकाश",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["धूप", "चन्दनादि", "जटामांस्यादि", "महिषाक्षादि", "सुगन्ध"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "शङ्खद्राव": {
+    "lemma": "शङ्खद्राव",
+    "default": {
+      "meaning": "शंख व हाडे विरघळवणारा तीव्र क्षारार्क",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["शङ्खद्रावः", "शङ्खद्रावम्", "शङ्खद्रावेण", "शङ्खद्रावस्य"],
+    "senses": [
+      {
+        "meaning": "सर्व क्षार व लवणाष्टक यांना लिंबाच्या रसात भावना देऊन काचेच्या कुपीतून काढलेला अत्यंत तीक्ष्ण अर्क (ज्यात शंख, शिंपले व मांस विरघळतात)",
+        "domain": "आयुर्वेद / रसशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["क्षारार्क", "लवणाष्टक", "काचकूपी", "अस्थि", "व्रणभेदन"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "सुरा": {
+    "lemma": "सुरा",
+    "default": {
+      "meaning": "सुरा मद्य / तांदळाचे मद्य",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["सुरा", "सुराम्", "सुरया", "सुरायाः"],
+    "senses": [
+      {
+        "meaning": "तांदूळ व कोहळा इत्यादींच्या पिठापासून आंबवून काढलेला मद्यार्क (ज्याचे सात्त्विक, राजस व तामस असे भेद आहेत)",
+        "domain": "आयुर्वेद / मद्यवर्ग",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["मद्य", "वारुणी", "शालि", "पेठक", "मण्ड"]
+      }
+    ],
+    "sandhi_exceptions": []
+  }
+}
+
+{
+  "कचूर": {
+    "lemma": "कचूर",
+    "default": {
+      "meaning": "कचूर (सुगंधी कंद)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["कचूरः", "कचूरम्", "कचूरेण", "कचूरिणी"],
+    "senses": [
+      {
+        "meaning": "चंदनादी वासना गणातील व श्वास-कास नाशक सुगंधी औषधी कंद",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["चन्दनादि", "सुगन्धगण", "शटी", "वासना"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "कलश": {
+    "lemma": "कलश",
+    "default": {
+      "meaning": "मातीचा घडा / मडके",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["कलशः", "कलशम्", "कलशेन", "कलशे"],
+    "senses": [
+      {
+        "meaning": "ओल्या लाकडांचे तुकडे पाण्यात भिजवून उन्हात ठेवण्यासाठी वापरले जाणारे मातीचे भांडे",
+        "domain": "आयुर्वेद / अर्कप्रकाश",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["काष्ठार्क", "घर्म", "पात्र", "यन्त्र"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "गुग्गुलु": {
+    "lemma": "गुग्गुलु",
+    "default": {
+      "meaning": "गुग्गुळ (सुगंधी डिंक)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["गुग्गुलुः", "गुग्गुलुम्", "गुग्गुलुना", "महिषगुग्गुलुः"],
+    "senses": [
+      {
+        "meaning": "दशांग धूप आणि वातरोग शमनासाठी वापरला जाणारा वृक्षनिर्यास (विशेषतः म्हैसागुग्गुळ)",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["महिषाक्ष", "दशाङ्गधूप", "वातहर", "वातरक्त"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "त्रिकटु": {
+    "lemma": "त्रिकटु",
+    "default": {
+      "meaning": "सुंठ, मिरी आणि पिंपळी यांचा समूह",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["त्रिकटु", "त्रिकटुकम्", "त्रिकटुना", "व्योषम्"],
+    "senses": [
+      {
+        "meaning": "कठीण द्रव्य वर्गातील तीन उष्ण औषधींचा प्रसिद्ध गण (सुंठ, काळी मिरी आणि पिंपळी)",
+        "domain": "आयुर्वेद / गणवर्ग",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["शुण्ठी", "पिप्पली", "मरिच", "कठिनद्रव्य", "कफहर"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "दशाङ्गधूप": {
+    "lemma": "दशाङ्गधूप",
+    "default": {
+      "meaning": "दहा सुगंधी द्रव्यांचा धूप",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["दशाङ्गधूपः", "दशाङ्गधूपम्", "दशाङ्गधूपेन"],
+    "senses": [
+      {
+        "meaning": "गंधक, म्हैसागुग्गुळ, चंदन, जटामांसी, सज्जीखार, राळ, वाळा, तूप, कापूर आणि कस्तुरी यांपासून बनलेला श्रेष्ठ धूप",
+        "domain": "आयुर्वेद / अर्कप्रकाश",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["गन्धपाषाण", "गुग्गुलु", "चन्दन", "जटामांसी", "कर्पूर", "मृगनाभि"]
+      }
+    ],
+    "sandhi_exceptions": [
+      {
+        "combined": "दशाङ्ग",
+        "split": "दश + अङ्ग",
+        "rule": "सवर्णदीर्घ संधी"
+      }
+    ]
+  },
+  "निम्बु": {
+    "lemma": "निम्बु",
+    "default": {
+      "meaning": "लिंबू",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["निम्बुः", "निम्बुम्", "निम्बुनीरेण", "निम्बूकरसैः"],
+    "senses": [
+      {
+        "meaning": "शंखद्राव तयार करताना सर्व क्षार व मिठाला भावना देण्यासाठी वापरले जाणारे आंबट फळ",
+        "domain": "आयुर्वेद / अम्लवर्ग",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["शङ्खद्राव", "क्षारार्क", "लवणाष्टक", "भावना"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "भूनिम्ब": {
+    "lemma": "भूनिम्ब",
+    "default": {
+      "meaning": "चिरायता (किराततिक्त)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["भूनिम्बः", "भूनिम्बम्", "भूनिम्बेन", "भूनिम्बादि"],
+    "senses": [
+      {
+        "meaning": "कठीण द्रव्य वर्गातील कडू, ज्वरनाशक आणि रक्तशोधक वनस्पती",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["किरात", "कठिनद्रव्य", "ज्वर", "तृषा", "कुष्ठ"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "महिषाक्ष": {
+    "lemma": "महिषाक्ष",
+    "default": {
+      "meaning": "म्हैसागुग्गुळ",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["महिषाक्षः", "महिषाक्षम्", "महिषाक्षादि"],
+    "senses": [
+      {
+        "meaning": "सर्व वातरोगांमध्ये अर्काला वासना देण्यासाठी वापरला जाणारा गुग्गुळाचा श्रेष्ठ प्रकार",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["गुग्गुलु", "वातरोग", "वासना", "राल"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "मालती": {
+    "lemma": "मालती",
+    "default": {
+      "meaning": "चमेली / मालती लता",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["मालती", "मालतीम्", "मालत्या", "मालतीभवैः"],
+    "senses": [
+      {
+        "meaning": "द्रवद्रव्यांच्या अर्क प्रक्रियेत आच्छादनासाठी (पिधान) वापरली जाणारी सुगंधी फुले",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["जाती", "चम्बेली", "पिधान", "शतपत्र"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "मेथिका": {
+    "lemma": "मेथिका",
+    "default": {
+      "meaning": "मेथी",
+      "pos": "noun",
+      "marathi_gender": "feminine"
+    },
+    "inflections": ["मेथिका", "मेथिकाम्", "मेथिकया", "मेथिकायाः"],
+    "senses": [
+      {
+        "meaning": "मांसार्काची दुर्गंधी नष्ट करण्यासाठी धूपात वापरली जाणारी वात-कफनाशक औषधी वनस्पती",
+        "domain": "आयुर्वेद / वनस्पतीशास्त्र",
+        "pos": "noun",
+        "marathi_gender": "feminine",
+        "priority": 1,
+        "triggers": ["हिङ्गु", "जीरक", "राजिका", "दुर्गन्धनाशन", "चतुर्बीज"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "राल": {
+    "lemma": "राल",
+    "default": {
+      "meaning": "राळ (साल वृक्षाचा डिंक)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["रालः", "रालम्", "रालेन", "रालकम्", "सर्जरसः"],
+    "senses": [
+      {
+        "meaning": "दशांग धूप आणि महिषाक्षादि वासना गणातील सुगंधी व जंतुघ्न वृक्षनिर्यास",
+        "domain": "आयुर्वेद / धूपवर्ग",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["सर्ज", "दशाङ्गधूप", "महिषाक्षादि", "धूपगण"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "शतपत्र": {
+    "lemma": "शतपत्र",
+    "default": {
+      "meaning": "कमळ (शंभर पाकळ्यांचे फूल)",
+      "pos": "noun",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["शतपत्रम्", "शतपत्रेण", "शतपत्रैः", "शतपत्री"],
+    "senses": [
+      {
+        "meaning": "द्रवद्रव्ये व लसणाचा अर्क काढताना आच्छादनासाठी (पिधान) वापरले जाणारे शीतल कमळाचे फूल",
+        "domain": "आयुर्वेद / जलपुष्पवर्ग",
+        "pos": "noun",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["कमल", "पद्मिनी", "पिधान", "आच्छादन", "पित्तहर"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "शालि": {
+    "lemma": "शालि",
+    "default": {
+      "meaning": "तांदूळ (साळीचे धान्य)",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["शालिः", "शालिम्", "शालिना", "शालिचूर्णादि", "शालिपिष्ट"],
+    "senses": [
+      {
+        "meaning": "धान्याम्ल व सुरा मद्य तयार करण्यासाठी वापरले जाणारे उत्तम प्रतीचे तांदूळ",
+        "domain": "आयुर्वेद / धान्यवर्ग",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["धान्याम्ल", "सुरा", "शण्डाकी", "शालिगण"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "शीतरस": {
+    "lemma": "शीतरस",
+    "default": {
+      "meaning": "कच्च्या उसाच्या रसाचे मद्य",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["शीतरसः", "शीतरसम्", "शीतरसेन"],
+    "senses": [
+      {
+        "meaning": "उसाचा कच्चा (न शिजवलेला) रस आंबवून यंत्राद्वारे काढलेले मद्य (सीधु मद्याचा प्रकार)",
+        "domain": "आयुर्वेद / मद्यवर्ग",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["सीधु", "पक्वरस", "इक्षु", "मद्य"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "सीधु": {
+    "lemma": "सीधु",
+    "default": {
+      "meaning": "उसाच्या रसापासून बनवलेले मद्य",
+      "pos": "noun",
+      "marathi_gender": "masculine"
+    },
+    "inflections": ["सीधुः", "सीधुम्", "सीधुना"],
+    "senses": [
+      {
+        "meaning": "उसाच्या शिजवलेल्या (पक्व) किंवा कच्च्या रसापासून तयार केलेले सुगंधी व पाचक मद्य",
+        "domain": "आयुर्वेद / मद्यवर्ग",
+        "pos": "noun",
+        "marathi_gender": "masculine",
+        "priority": 1,
+        "triggers": ["इक्षु", "शीतरस", "पक्वरस", "मद्य"]
+      }
+    ],
+    "sandhi_exceptions": []
+  },
+  "स्तम्भक": {
+    "lemma": "स्तम्भक",
+    "default": {
+      "meaning": "उतू जाण्यापासून रोखणारे द्रव्य",
+      "pos": "adjective",
+      "marathi_gender": "neuter"
+    },
+    "inflections": ["स्तम्भकः", "स्तम्भकम्", "स्तम्भकेन"],
+    "senses": [
+      {
+        "meaning": "दूध, दही, तूप, तेल व मद्य यांचा अर्क काढताना त्यांना उकळून बाहेर येण्यापासून रोखणारे पदार्थ (लोणी, मेण, पेंड इ.)",
+        "domain": "आयुर्वेद / अर्कप्रकाश",
+        "pos": "adjective",
+        "marathi_gender": "neuter",
+        "priority": 1,
+        "triggers": ["द्रवद्रव्य", "नवनीत", "पिण्याक", "मधूच्छिष्ट", "कीचक"]
+      }
+    ],
+    "sandhi_exceptions": []
+  }
+}
