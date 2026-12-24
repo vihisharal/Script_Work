@@ -85,5 +85,5 @@ if __name__ == "__main__":
     # तुम्ही पाठवलेला संपूर्ण JSON डेटा ज्या फाईलमध्ये सेव्ह केला आहे तिचे नाव येथे द्या
     merge_and_clean_dictionary(
         input_file="raw_data.json", 
-        output_file="arkaprakash_dict.json"
+        output_file="output/arkaprakash_dict.json"
     )
