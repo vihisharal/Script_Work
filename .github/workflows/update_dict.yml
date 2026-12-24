@@ -28,6 +28,6 @@ jobs:
         run: |
           git config --global user.name "GitHub Action"
           git config --global user.email "action@github.com"
-          git add arkaprakash_dict.json
+          git add json-repair-temp/output/arkaprakash_dict.json
           git commit -m "Auto-update arkaprakash_dict.json" || exit 0
           git push
