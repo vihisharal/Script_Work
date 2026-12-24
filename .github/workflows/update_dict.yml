@@ -1,19 +1,16 @@
-name: Update Arkaprakash Dictionary
+name: Run Merge Script
 
 on:
-  push:
-    paths:
-      - 'json-repair-temp/input/raw_data.json'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  build:
+  run-python:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout files
         uses: actions/checkout@v4
 
       - name: Set up Python
@@ -21,13 +18,13 @@ jobs:
         with:
           python-version: '3.10'
 
-      - name: Run Merge Script
+      - name: Run merge_and_clean_dict.py
         run: python json-repair-temp/merge_and_clean_dict.py
 
-      - name: Commit and push updated dictionary
+      - name: Save arkaprakash_dict.json
         run: |
           git config --global user.name "GitHub Action"
           git config --global user.email "action@github.com"
           git add json-repair-temp/output/arkaprakash_dict.json
-          git commit -m "Auto-update arkaprakash_dict.json" || exit 0
+          git commit -m "Generated clean arkaprakash_dict.json" || exit 0
           git push
