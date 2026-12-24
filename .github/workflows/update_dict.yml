@@ -3,7 +3,7 @@ name: Update Arkaprakash Dictionary
 on:
   push:
     paths:
-      - 'raw_data.json'
+      - 'json-repair-temp/input/raw_data.json'
   workflow_dispatch:
 
 permissions:
@@ -22,7 +22,7 @@ jobs:
           python-version: '3.10'
 
       - name: Run Merge Script
-        run: python merge_and_clean_dict.py
+        run: python json-repair-temp/merge_and_clean_dict.py
 
       - name: Commit and push updated dictionary
         run: |
